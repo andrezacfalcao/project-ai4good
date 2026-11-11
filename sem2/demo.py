@@ -77,7 +77,8 @@ def main():
     a = ap.parse_args()
 
     commit = sh("git", "-C", str(RAIZ), "rev-parse", "--short", "HEAD") or "?"
-    sujo = " (com mudanças sem commit)" if sh("git", "-C", str(RAIZ), "status", "--porcelain", "--", "sem2", "tec/site") else ""
+    sujo = " (com mudanças sem commit)" if sh("git", "-C", str(RAIZ), "status", "--porcelain", "--untracked-files=no",
+                                              "--", "sem2/demo.py", "tec/site/atlas.py") else ""
     print(f"Atlas do Erro · sem2 · commit {commit}{sujo} · {maquina()}\n")
 
     t0 = time.perf_counter()
