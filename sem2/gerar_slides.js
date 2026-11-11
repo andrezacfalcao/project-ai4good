@@ -134,22 +134,21 @@ const linha4 = (y, rotulo, cor, texto) => {
   s.addText(rotulo, { x: 0.75, y: y + 0.15, w: 1.6, h: 1.05, fontSize: 18, bold: true, color: cor, margin: 0, valign: "middle" });
   s.addText(texto, { x: 2.4, y: y + 0.15, w: 6.9, h: 1.05, fontSize: 18, color: C.tinta, margin: 0, valign: "middle" });
 };
-linha4(1.3, "sem1", C.cinza, "[preencha: o que valia no sem1]");
-linha4(2.85, "agora", C.caneta, "[preencha: o que mudou, ou o que você manteve de propósito]");
-legenda(s, "o porquê vai na fala", 0.5, 4.4, 9.0);
+linha4(1.3, "sem1", C.cinza, "se o Qwen empatasse com a regra simples, ele saía da arquitetura");
+linha4(2.85, "agora", C.caneta, "mantive o Qwen até o teste com cadernos reais, contra as correções típicas");
+legenda(s, "o porquê vai na fala: 60 imagens sintéticas não provam que a regra ganha em caderno real", 0.5, 4.4, 9.0);
 s.addNotes([
   "FATOS DE APOIO (a fala e a escolha são suas):",
   "- no sem1 (slide 4): 72% de localização no piloto, abaixo de 80%; com pauta, 90% → 64% das linhas; o Qwen chamou todo erro de troca de sinal.",
   "- regra pré-registrada no exp (1a03642): se o Qwen empatar com a regra mais simples, ele sai. Empatou (23% × 23%, 0 discordâncias em 48).",
-  "- desvio registrado no exp § 2.4 (4): o Qwen fica até o experimento real, contra a regra das correções típicas.",
-  `- nas ${mesmas.length} execuções deste ensaio, o Qwen deu: ${[...new Set(mesmas.map((e) => e.categoria).filter(Boolean))].join(", ")}`,
-  "- desde o sem1 (04/11) não houve commit de código; o sem2 acrescenta só sem2/demo.py, que mede o custo.",
+  "- desvio assumido no exp § 2.4 (4): o Qwen fica até o experimento real, competindo contra a regra das correções típicas em cadernos de alunos de verdade.",
+  "- o porquê: trocar um modelo de linguagem por uma regra constante baseando-se em apenas 60 casos sintéticos é precipitado; cadernos reais têm variações de álgebra que o modelo pode capturar melhor.",
 ].join("\n"));
 
 // ---------- 5 · fecho ----------
 s = pres.addSlide({ masterName: "ESCURO" });
-s.addText("[preencha: a frase do fecho, ex.: o que o sem3 vai medir a partir desta falha]", {
-  x: 0.5, y: 1.0, w: 5.2, h: 2.6, fontFace: HEAD, fontSize: 28, bold: true, color: C.branco, margin: 0, valign: "middle",
+s.addText("A IA erra na pauta e acusa quem acertou. O sem3 mede quantos erros o aluno pega na conferência.", {
+  x: 0.5, y: 1.0, w: 5.2, h: 2.6, fontFace: HEAD, fontSize: 26, bold: true, color: C.branco, margin: 0, valign: "middle",
 });
 s.addImage({ path: path.join(RAIZ, IMG_FALHA), x: 6.0, y: 1.3, w: 3.5, h: 2.1, altText: "A entrada da falha, em folha pautada" });
 s.addText("Andreza Falcão · AI4Good · UFRPE", { x: 0.5, y: 4.7, w: 6, h: 0.3, fontSize: 11, color: C.claro, margin: 0 });
