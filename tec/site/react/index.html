@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas do Erro · Diagnóstico Formativo</title>
+  <script src="/react.min.js"></script>
+  <script src="/react-dom.min.js"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-hover: #cbd5e1;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --primary-soft: #eef2ff;
+      --primary-text: #3730a3;
+      --rose: #e11d48;
+      --rose-soft: #fff1f2;
+      --rose-border: #fecdd3;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.03);
+      --shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.05), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 32px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    .brand span.sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .badge.ok {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border-color: var(--emerald-border);
+    }
+
+    .badge.err {
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-color: var(--rose-border);
+    }
+
+    .container {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 22px 32px 56px;
+    }
+
+    .selector-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      align-items: center;
+    }
+
+    .pill {
+      cursor: pointer;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      transition: all 0.12s ease;
+    }
+
+    .pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 2px 6px rgba(79, 70, 229, 0.25);
+    }
+
+    button {
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      padding: 9px 15px;
+      background: var(--surface);
+      color: var(--text-secondary);
+      transition: transform 0.08s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: var(--shadow-sm);
+      user-select: none;
+    }
+
+    button:active:not(:disabled) {
+      transform: scale(0.96);
+    }
+
+    button:hover:not(:disabled) {
+      border-color: var(--border-hover);
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+
+    button.active-preset {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary-text);
+      box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+    }
+
+    button:disabled {
+      opacity: 0.55;
+      cursor: wait;
+    }
+
+    button.primary {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    button.primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+      color: #ffffff;
+    }
+
+    button.secondary {
+      background: var(--primary-soft);
+      color: var(--primary-text);
+      border-color: #c7d2fe;
+    }
+
+    button.secondary:hover:not(:disabled) {
+      background: #e0e7ff;
+    }
+
+    button.success {
+      background: var(--emerald);
+      color: #ffffff;
+      border-color: var(--emerald);
+    }
+
+    button.success:hover:not(:disabled) {
+      background: #047857;
+      color: #ffffff;
+    }
+
+    .question-picker-row {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 14px;
+      align-items: end;
+    }
+
+    @media (max-width: 980px) {
+      .question-picker-row { grid-template-columns: 1fr; }
+    }
+
+    .control-group label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    select, input[type="text"] {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--surface);
+      transition: border-color 0.15s;
+      outline: none;
+    }
+
+    select:focus, input[type="text"]:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+    }
+
+    .nav-select-wrap {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 980px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 14px 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .step-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .step-tag.ia {
+      background: var(--primary-soft);
+      color: var(--primary-text);
+    }
+
+    .step-tag.regra {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+    }
+
+    .step-tag.pessoa {
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .notebook-preview {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #ffffff;
+      display: block;
+      margin-bottom: 12px;
+      padding: 6px;
+    }
+
+    .strip-row {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 14px;
+      align-items: center;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 10px;
+      background: var(--bg);
+    }
+
+    .strip-row.quebra {
+      border-color: var(--rose-border);
+      background: var(--rose-soft);
+    }
+
+    .strip-row img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .mono-input {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .alert {
+      padding: 13px 16px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      border: 1px solid transparent;
+    }
+
+    .alert.quebra {
+      background: var(--rose-soft);
+      border-color: var(--rose-border);
+      color: #9f1239;
+    }
+
+    .alert.ok {
+      background: var(--emerald-soft);
+      border-color: var(--emerald-border);
+      color: #065f46;
+    }
+
+    .alert.warn {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: #92400e;
+    }
+
+    .alert.hint {
+      background: var(--primary-soft);
+      border-color: #c7d2fe;
+      color: #1e1b4b;
+    }
+
+    .cost-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .cost-box {
+      background: var(--bg);
+      border-radius: 11px;
+      padding: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .cost-box.medido {
+      background: var(--primary-soft);
+      border-color: #c7d2fe;
+    }
+
+    .big-num {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 4px 0 2px;
+      letter-spacing: -0.02em;
+    }
+
+    .cost-box.medido .big-num {
+      color: var(--primary);
+    }
+
+    .small-muted {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .gab-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .gab-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 12px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .gab-item .val {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 4px;
+      color: var(--text);
+    }
+
+    .atlas-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .atlas-bar-track {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .atlas-bar-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .spinner {
+      width: 38px;
+      height: 38px;
+      border: 3.5px solid var(--primary-soft);
+      border-top-color: var(--primary);
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      margin: 0 auto 16px;
+    }
+
+    @keyframes pulseBar {
+      0% { width: 15%; }
+      50% { width: 85%; }
+      100% { width: 95%; }
+    }
+
+    .loading-bar-track {
+      max-width: 320px;
+      height: 6px;
+      background: var(--surface-subtle);
+      border-radius: 999px;
+      margin: 14px auto 0;
+      overflow: hidden;
+    }
+
+    .loading-bar-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+      animation: pulseBar 3.2s ease-out forwards;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script>
+    const e = React.createElement;
+    const { useState, useEffect } = React;
+
+    const NOMES_CAT = {
+      troca_sinal: "Troca de sinal na transposição",
+      conta: "Erro aritmético (conta)",
+      distributiva: "Distributiva incompleta",
+      divisao: "Erro na divisão ao isolar x",
+      outro: "Outro",
+    };
+
+    const FILTROS = [
+      { id: "todos", rotulo: "Todas as questões (63)" },
+      { id: "tec", rotulo: "Cadernos tec (3)" },
+      { id: "troca_sinal", rotulo: "Troca de sinal (12)" },
+      { id: "distributiva", rotulo: "Distributiva (12)" },
+      { id: "conta", rotulo: "Erro de conta (12)" },
+      { id: "divisao", rotulo: "Divisão (12)" },
+      { id: "sem_erro", rotulo: "Resolução correta (12)" },
+      { id: "upload", rotulo: "📷 Enviar foto" },
+    ];
+
+    function App() {
+      const [status, setStatus] = useState(null);
+      const [filtro, setFiltro] = useState("todos");
+      const [itemChave, setItemChave] = useState("tec:caderno-1.png");
+      const [modelo, setModelo] = useState("qwen2.5:1.5b");
+      const [recorte, setRecorte] = useState("vaos");
+      const [listaFixa, setListaFixa] = useState(true);
+      const [carregando, setCarregando] = useState(false);
+      const [segundosDecorridos, setSegundosDecorridos] = useState(0);
+      const [resultado, setResultado] = useState(null);
+      const [linhasEdit, setLinhasEdit] = useState([]);
+      const [catContestada, setCatContestada] = useState("");
+      const [atlasRegistrado, setAtlasRegistrado] = useState(false);
+      const [uploadB64, setUploadB64] = useState(null);
+
+      useEffect(() => {
+        fetch("/api/status")
+          .then((r) => r.json())
+          .then((d) => {
+            setStatus(d);
+            if (d.modelo_padrao) setModelo(d.modelo_padrao);
+          });
+      }, []);
+
+      // Cronômetro visual durante o carregamento para feedback imediato
+      useEffect(() => {
+        if (!carregando) {
+          setSegundosDecorridos(0);
+          return;
+        }
+        const t0 = Date.now();
+        const id = setInterval(() => {
+          setSegundosDecorridos(((Date.now() - t0) / 1000).toFixed(1));
+        }, 100);
+        return () => clearInterval(id);
+      }, [carregando]);
+
+      // Junta os 3 cadernos do tec + as 60 resoluções do exp numa lista unificada de 63 questões
+      const todosOsCasos = status
+        ? [
+            ...(status.casos_tec || []).map((c) => ({ ...c, chave: `tec:${c.nome}`, origem: "tec" })),
+            ...(status.casos_exp || []).map((c) => ({ ...c, chave: `exp:${c.nome}`, origem: "exp" })),
+          ]
+        : [];
+
+      const casosFiltrados = todosOsCasos.filter((c) => {
+        if (filtro === "todos") return true;
+        if (filtro === "tec") return c.origem === "tec";
+        return c.origem === "exp" && c.tipo === filtro;
+      });
+
+      const casoAtual =
+        filtro === "upload"
+          ? null
+          : todosOsCasos.find((c) => c.chave === itemChave) || casosFiltrados[0] || null;
+
+      const conjuntoAtual = filtro === "upload" ? "upload" : casoAtual ? casoAtual.origem : "tec";
+      const nomeImgAtual = filtro === "upload" ? "upload.png" : casoAtual ? casoAtual.nome : "caderno-1.png";
+
+      function executarAtlas(opcoes = {}) {
+        const conj = opcoes.conjunto !== undefined ? opcoes.conjunto : conjuntoAtual;
+        const nm = opcoes.nome !== undefined ? opcoes.nome : nomeImgAtual;
+        const rec = opcoes.recorte !== undefined ? opcoes.recorte : recorte;
+        const lf = opcoes.listaFixa !== undefined ? opcoes.listaFixa : listaFixa;
+        const lin = opcoes.linhas !== undefined ? opcoes.linhas : null;
+
+        setCarregando(true);
+        setAtlasRegistrado(false);
+        fetch("/api/rodar", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            conjunto: conj,
+            nome: nm,
+            modelo,
+            recorte: rec,
+            lista_fixa: lf,
+            linhas: lin,
+            imagem_b64: conj === "upload" ? uploadB64 : null,
+          }),
+        })
+          .then((r) => r.json())
+          .then((res) => {
+            setResultado(res);
+            setLinhasEdit(res.linhas || []);
+            setCatContestada(res.categoria || "troca_sinal");
+            setCarregando(false);
+          })
+          .catch(() => setCarregando(false));
+      }
+
+      function selecionarQuestao(novaChave, autoRodar = true) {
+        setItemChave(novaChave);
+        const achou = todosOsCasos.find((c) => c.chave === novaChave);
+        if (achou && autoRodar) {
+          executarAtlas({ conjunto: achou.origem, nome: achou.nome, linhas: null });
+        } else {
+          setResultado(null);
+        }
+      }
+
+      function navegarQuestao(delta) {
+        if (!casosFiltrados.length || !casoAtual) return;
+        const idx = casosFiltrados.findIndex((c) => c.chave === casoAtual.chave);
+        const novoIdx = (idx + delta + casosFiltrados.length) % casosFiltrados.length;
+        selecionarQuestao(casosFiltrados[novoIdx].chave, true);
+      }
+
+      function atalhoExemplo(qual) {
+        if (qual === "demo") {
+          setFiltro("todos");
+          setItemChave("tec:caderno-1.png");
+          setRecorte("vaos");
+          setListaFixa(true);
+          executarAtlas({ conjunto: "tec", nome: "caderno-1.png", recorte: "vaos", listaFixa: true, linhas: null });
+        } else if (qual === "falha") {
+          setFiltro("todos");
+          setItemChave("exp:sem_erro-06.png");
+          setRecorte("vaos");
+          setListaFixa(true);
+          executarAtlas({ conjunto: "exp", nome: "sem_erro-06.png", recorte: "vaos", listaFixa: true, linhas: null });
+        } else if (qual === "distributiva") {
+          setFiltro("todos");
+          setItemChave("exp:distributiva-01.png");
+          setRecorte("vaos");
+          setListaFixa(true);
+          executarAtlas({ conjunto: "exp", nome: "distributiva-01.png", recorte: "vaos", listaFixa: true, linhas: null });
+        }
+      }
+
+      function registrarNoAtlas() {
+        fetch("/api/atlas", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            categoria: catContestada,
+            exercicio: nomeImgAtual,
+            semana: "Semana 45",
+          }),
+        })
+          .then((r) => r.json())
+          .then((d) => {
+            setStatus((ant) => ({ ...ant, atlas_turma: d.atlas_turma }));
+            setAtlasRegistrado(true);
+          });
+      }
+
+      const mem = (resultado && resultado.memoria) || (status && status.memoria) || {};
+      const atlasTurma = (status && status.atlas_turma) || [];
+      const contagemAtlas = atlasTurma.reduce((acc, item) => {
+        acc[item.categoria] = (acc[item.categoria] || 0) + 1;
+        return acc;
+      }, {});
+
+      const urlImagem =
+        conjuntoAtual === "upload"
+          ? uploadB64
+          : `/api/imagem?conjunto=${encodeURIComponent(conjuntoAtual)}&nome=${encodeURIComponent(nomeImgAtual)}`;
+
+      return e(
+        "div",
+        null,
+        // HEADER
+        e(
+          "header",
+          null,
+          e(
+            "div",
+            { className: "brand" },
+            e("div", { className: "brand-icon" }, "∑"),
+            e(
+              "div",
+              null,
+              e("h1", null, "Atlas do Erro"),
+              e(
+                "span",
+                { className: "sub" },
+                "Diagnóstico formativo de álgebra manuscrita · TrOCR + SymPy + Qwen local"
+              )
+            )
+          ),
+          e(
+            "div",
+            { className: "badges" },
+            status && e("span", { className: "badge" }, `commit ${status.commit}`),
+            status && e("span", { className: "badge" }, status.maquina),
+            status && status.modelos && status.modelos.length > 0
+              ? e("span", { className: "badge ok" }, `● Ollama (${modelo})`)
+              : e("span", { className: "badge err" }, "○ Ollama offline")
+          )
+        ),
+
+        // CONTAINER
+        e(
+          "div",
+          { className: "container" },
+          // PAINEL DE SELEÇÃO DAS 63 QUESTÕES E FILTROS
+          e(
+            "div",
+            { className: "selector-panel" },
+            // Pílulas de filtro por categoria (mostrando onde estão as 60 questões + 3 do tec)
+            e(
+              "div",
+              { className: "filter-pills" },
+              e(
+                "span",
+                { style: { fontSize: "12px", fontWeight: 600, color: "var(--text-muted)", marginRight: "4px" } },
+                "Filtrar banco de questões:"
+              ),
+              FILTROS.map((f) =>
+                e(
+                  "span",
+                  {
+                    key: f.id,
+                    className: "pill" + (filtro === f.id ? " active" : ""),
+                    onClick: () => {
+                      setFiltro(f.id);
+                      if (f.id !== "upload") {
+                        const lista = todosOsCasos.filter((c) => {
+                          if (f.id === "todos") return true;
+                          if (f.id === "tec") return c.origem === "tec";
+                          return c.origem === "exp" && c.tipo === f.id;
+                        });
+                        if (lista.length > 0) {
+                          selecionarQuestao(lista[0].chave, true);
+                        }
+                      }
+                    },
+                  },
+                  f.rotulo
+                )
+              )
+            ),
+
+            // Linha do seletor de questão (com botões Anterior / Próxima) + configurações
+            e(
+              "div",
+              { className: "question-picker-row" },
+              filtro !== "upload"
+                ? e(
+                    "div",
+                    { className: "control-group" },
+                    e(
+                      "label",
+                      null,
+                      `Escolher questão (${casosFiltrados.length} disponíveis neste filtro — seleciona e já avalia):`
+                    ),
+                    e(
+                      "div",
+                      { className: "nav-select-wrap" },
+                      e(
+                        "button",
+                        {
+                          onClick: () => navegarQuestao(-1),
+                          disabled: carregando || casosFiltrados.length <= 1,
+                          title: "Questão anterior",
+                        },
+                        "←"
+                      ),
+                      e(
+                        "select",
+                        {
+                          value: casoAtual ? casoAtual.chave : "",
+                          disabled: carregando,
+                          onChange: (ev) => selecionarQuestao(ev.target.value, true),
+                        },
+                        casosFiltrados.map((c, i) =>
+                          e(
+                            "option",
+                            { key: c.chave, value: c.chave },
+                            `${i + 1}. [${c.origem}] ${c.nome} — ${c.linhas[0]} (${c.tipo.replace("_", " ")}, ${
+                              c.foto
+                            })`
+                          )
+                        )
+                      ),
+                      e(
+                        "button",
+                        {
+                          onClick: () => navegarQuestao(1),
+                          disabled: carregando || casosFiltrados.length <= 1,
+                          title: "Próxima questão",
+                        },
+                        "→"
+                      )
+                    )
+                  )
+                : e(
+                    "div",
+                    { className: "control-group" },
+                    e("label", null, "Enviar foto do caderno (PNG ou JPG):"),
+                    e("input", {
+                      type: "file",
+                      accept: "image/*",
+                      onChange: (ev) => {
+                        const f = ev.target.files[0];
+                        if (!f) return;
+                        const reader = new FileReader();
+                        reader.onload = () => {
+                          setUploadB64(reader.result);
+                          setResultado(null);
+                        };
+                        reader.readAsDataURL(f);
+                      },
+                    })
+                  ),
+
+              e(
+                "div",
+                { className: "control-group" },
+                e("label", null, "Recorte de Linhas (Passo 3)"),
+                e(
+                  "select",
+                  {
+                    value: recorte,
+                    disabled: carregando,
+                    onChange: (ev) => {
+                      const nv = ev.target.value;
+                      setRecorte(nv);
+                      executarAtlas({ recorte: nv, linhas: null });
+                    },
+                  },
+                  e("option", { value: "vaos" }, "Pelos vãos entre linhas (flx)"),
+                  e("option", { value: "fixo" }, "Três faixas fixas (tec)")
+                )
+              ),
+
+              e(
+                "div",
+                { className: "control-group" },
+                e("label", null, "Exemplos em 1 clique"),
+                e(
+                  "div",
+                  { style: { display: "flex", gap: "6px" } },
+                  e(
+                    "button",
+                    {
+                      className: itemChave === "tec:caderno-1.png" ? "active-preset" : "",
+                      style: { flex: 1, padding: "8px 8px", fontSize: "12px" },
+                      disabled: carregando,
+                      onClick: () => atalhoExemplo("demo"),
+                    },
+                    "Caderno 1 (Sinal)"
+                  ),
+                  e(
+                    "button",
+                    {
+                      className: itemChave === "exp:sem_erro-06.png" ? "active-preset" : "",
+                      style: { flex: 1, padding: "8px 8px", fontSize: "12px" },
+                      disabled: carregando,
+                      onClick: () => atalhoExemplo("falha"),
+                    },
+                    "Pauta (5 vira S)"
+                  ),
+                  e(
+                    "button",
+                    {
+                      className: itemChave === "exp:distributiva-01.png" ? "active-preset" : "",
+                      style: { flex: 1, padding: "8px 8px", fontSize: "12px" },
+                      disabled: carregando,
+                      onClick: () => atalhoExemplo("distributiva"),
+                    },
+                    "Distributiva"
+                  )
+                )
+              )
+            )
+          ),
+
+          // GRID PRINCIPAL
+          e(
+            "div",
+            { className: "main-grid" },
+            // COLUNA ESQUERDA: FOTO + DESEMPENHO + ATLAS DA TURMA
+            e(
+              "div",
+              null,
+              e(
+                "div",
+                { className: "card" },
+                e(
+                  "h2",
+                  null,
+                  `Passos 1 e 2 · ${casoAtual ? casoAtual.nome : "Foto do Caderno"}`,
+                  e("span", { className: "step-tag pessoa" }, casoAtual ? `Foto ${casoAtual.foto}` : "Pessoa")
+                ),
+                urlImagem &&
+                  e("img", {
+                    src: urlImagem,
+                    alt: "Caderno do aluno",
+                    className: "notebook-preview",
+                  }),
+                casoAtual &&
+                  e(
+                    "div",
+                    { className: "small-muted", style: { marginBottom: "14px" } },
+                    `Gabarito real: ${casoAtual.linhas.join(" → ")} (${
+                      casoAtual.linha_erro ? "quebra na linha " + casoAtual.linha_erro : "sem quebra"
+                    })`
+                  ),
+                e(
+                  "button",
+                  {
+                    className: "primary",
+                    style: { width: "100%", padding: "11px", fontSize: "14px" },
+                    onClick: () => executarAtlas({ linhas: null }),
+                    disabled: carregando,
+                  },
+                  carregando
+                    ? `⏳ Avaliando resolução… (${segundosDecorridos} s)`
+                    : "▶ Rodar o Atlas do Erro nesta imagem"
+                )
+              ),
+
+              // CARD DESEMPENHO E MEMÓRIA
+              e(
+                "div",
+                { className: "card" },
+                e(
+                  "h2",
+                  null,
+                  "Desempenho e Consumo Local",
+                  e("span", { className: "step-tag regra" }, "Tempo e Memória")
+                ),
+                e(
+                  "div",
+                  { className: "cost-compare" },
+                  e(
+                    "div",
+                    { className: "cost-box medido" },
+                    e("div", { style: { fontSize: "11px", fontWeight: 700, color: "var(--primary-text)" } }, "MEDIDO NESTA EXECUÇÃO"),
+                    e(
+                      "div",
+                      { className: "big-num" },
+                      carregando ? `${segundosDecorridos} s` : resultado ? `${resultado.t_total_s} s` : "—"
+                    ),
+                    e(
+                      "div",
+                      { className: "small-muted" },
+                      resultado
+                        ? `da foto à pista (OCR: ${resultado.t_ocr_s} s)`
+                        : "aguardando execução"
+                    ),
+                    e(
+                      "div",
+                      { className: "big-num", style: { marginTop: "10px" } },
+                      mem.soma_gb ? `${mem.soma_gb} GB` : "—"
+                    ),
+                    e(
+                      "div",
+                      { className: "small-muted" },
+                      `${mem.pico_python_gb || "—"} GB Python + ${mem.qwen_rss_gb || mem.qwen_size_gb || "—"} GB Qwen`
+                    )
+                  ),
+                  e(
+                    "div",
+                    { className: "cost-box" },
+                    e("div", { style: { fontSize: "11px", fontWeight: 700, color: "var(--text-muted)" } }, "REFERÊNCIA DO FLX (§ 2)"),
+                    e("div", { className: "big-num" }, "1,36–1,66 s"),
+                    e("div", { className: "small-muted" }, "Linux RTX 4050 (meta brw: ≤ 10 s)"),
+                    e("div", { className: "big-num", style: { marginTop: "10px" } }, "1,23 GB"),
+                    e("div", { className: "small-muted" }, "disco no flx · R$ 0/mês (local)")
+                  )
+                )
+              ),
+
+              // CARD PASSO 15 & 16: ATLAS DA TURMA
+              e(
+                "div",
+                { className: "card" },
+                e(
+                  "h2",
+                  null,
+                  "Passos 14 a 16 · Atlas da Turma",
+                  e("span", { className: "step-tag regra" }, "Anônimo")
+                ),
+                e(
+                  "p",
+                  { className: "small-muted", style: { marginTop: 0, marginBottom: "14px" } },
+                  "Contagem agregada de erros compartilhados pela turma (sem nome e sem foto):"
+                ),
+                Object.entries(contagemAtlas).map(([cat, qtd]) =>
+                  e(
+                    "div",
+                    { key: cat, className: "atlas-bar-row" },
+                    e("div", { style: { width: "175px", fontSize: "12.5px", color: "var(--text-secondary)" } }, NOMES_CAT[cat] || cat),
+                    e(
+                      "div",
+                      { className: "atlas-bar-track" },
+                      e("div", {
+                        className: "atlas-bar-fill",
+                        style: { width: `${Math.min(100, (qtd / Math.max(1, atlasTurma.length)) * 100)}%` },
+                      })
+                    ),
+                    e("div", { style: { width: "26px", fontSize: "13px", fontWeight: 600, textAlign: "right" } }, qtd)
+                  )
+                )
+              )
+            ),
+
+            // COLUNA DIREITA: FEEDBACK IMEDIATO DE CARREGAMENTO OU RESULTADO DOS PASSOS 3 A 9
+            e(
+              "div",
+              null,
+              carregando
+                ? e(
+                    "div",
+                    { className: "card", style: { textAlign: "center", padding: "64px 24px" } },
+                    e("div", { className: "spinner" }),
+                    e(
+                      "h2",
+                      { style: { justifyContent: "center", fontSize: "17px" } },
+                      `Processando ${nomeImgAtual}… (${segundosDecorridos} s)`
+                    ),
+                    e(
+                      "p",
+                      { className: "small-muted", style: { maxWidth: "420px", margin: "6px auto 0" } },
+                      "Passo 3: Recortando linhas → Passo 4: Lendo com TrOCR → Passo 6: Conferindo equivalência no SymPy → Passo 7: Gerando pista no Qwen local"
+                    ),
+                    e("div", { className: "loading-bar-track" }, e("div", { className: "loading-bar-fill" }))
+                  )
+                : !resultado
+                ? e(
+                    "div",
+                    { className: "card", style: { textAlign: "center", padding: "56px 24px" } },
+                    e("div", { style: { fontSize: "36px", marginBottom: "10px" } }, "📓"),
+                    e("h2", { style: { justifyContent: "center" } }, "Nenhuma resolução avaliada ainda"),
+                    e(
+                      "p",
+                      { className: "small-muted" },
+                      "Escolha qualquer uma das 63 questões no seletor acima ou clique em 'Rodar o Atlas do Erro' para iniciar."
+                    )
+                  )
+                : e(
+                    React.Fragment,
+                    null,
+                    // PASSOS 3 E 4: RECORTE E LEITURA + PASSO 5: CONFERÊNCIA DO ALUNO
+                    e(
+                      "div",
+                      { className: "card" },
+                      e(
+                        "h2",
+                        null,
+                        "Passos 3, 4 e 5 · Recorte, Leitura (TrOCR) e Conferência do Aluno",
+                        e("span", { className: "step-tag ia" }, "IA + Pessoa")
+                      ),
+                      e(
+                        "p",
+                        { className: "small-muted", style: { marginTop: 0 } },
+                        "No Passo 5, o aluno confere as linhas lidas e pode corrigir um caractere antes da verificação algébrica:"
+                      ),
+                      linhasEdit.map((linhaTxt, idx) =>
+                        e(
+                          "div",
+                          {
+                            key: idx,
+                            className:
+                              "strip-row" + (resultado.linha_quebra === idx + 1 ? " quebra" : ""),
+                          },
+                          resultado.faixas_b64 && resultado.faixas_b64[idx]
+                            ? e("img", { src: resultado.faixas_b64[idx], alt: `Linha ${idx + 1}` })
+                            : e("div", { className: "small-muted" }, `Linha ${idx + 1}`),
+                          e(
+                            "div",
+                            null,
+                            e(
+                              "label",
+                              { className: "small-muted", style: { display: "block", marginBottom: "4px" } },
+                              `Linha ${idx + 1} ${
+                                resultado.linha_quebra === idx + 1 ? "· quebra apontada" : ""
+                              }`
+                            ),
+                            e("input", {
+                              type: "text",
+                              className: "mono-input",
+                              value: linhaTxt,
+                              onChange: (ev) => {
+                                const copia = [...linhasEdit];
+                                copia[idx] = ev.target.value;
+                                setLinhasEdit(copia);
+                              },
+                            })
+                          )
+                        )
+                      ),
+                      e(
+                        "div",
+                        { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "14px" } },
+                        e(
+                          "span",
+                          { className: "small-muted" },
+                          `${resultado.linhas.length} linhas transcritas em ${resultado.t_ocr_s} s`
+                        ),
+                        e(
+                          "button",
+                          {
+                            className: "secondary",
+                            onClick: () => executarAtlas({ linhas: linhasEdit }),
+                            disabled: carregando,
+                          },
+                          "↻ Passo 5 · Reavaliar com transcrição corrigida"
+                        )
+                      )
+                    ),
+
+                    // PASSO 6: SYMPY
+                    e(
+                      "div",
+                      { className: "card" },
+                      e(
+                        "h2",
+                        null,
+                        "Passo 6 · Verificação Algébrica (SymPy)",
+                        e("span", { className: "step-tag regra" }, "Regra")
+                      ),
+                      resultado.diagnostico === "quebra"
+                        ? e(
+                            "div",
+                            { className: "alert quebra" },
+                            e("strong", null, `Quebra na linha ${resultado.linha_quebra}: `),
+                            e("code", null, resultado.diag_texto)
+                          )
+                        : resultado.diagnostico === "sem_quebra"
+                        ? e(
+                            "div",
+                            { className: "alert ok" },
+                            e("strong", null, "Sem quebra: "),
+                            "Todas as passagens mantêm equivalência algébrica. Resolução correta!"
+                          )
+                        : e(
+                            "div",
+                            { className: "alert warn" },
+                            e("strong", null, "Transcrição ilegível: "),
+                            resultado.diag_texto,
+                            ". O Qwen não é chamado até a correção no Passo 5."
+                          )
+                    ),
+
+                    // PASSOS 7, 8 E 9: QWEN + CONTESTAÇÃO + ACEITE
+                    e(
+                      "div",
+                      { className: "card" },
+                      e(
+                        "h2",
+                        null,
+                        "Passos 7, 8 e 9 · Tipo do Erro, Pista (Qwen 1.5B) e Revisão",
+                        e("span", { className: "step-tag ia" }, "IA Local + Pessoa")
+                      ),
+                      resultado.diagnostico !== "quebra"
+                        ? e(
+                            "p",
+                            { className: "small-muted" },
+                            "Sem quebra algébrica, o Qwen não é acionado."
+                          )
+                        : e(
+                            React.Fragment,
+                            null,
+                            e(
+                              "div",
+                              { style: { marginBottom: "12px", display: "flex", alignItems: "center", gap: "8px" } },
+                              e("span", { className: "small-muted" }, "Categoria:"),
+                              e(
+                                "span",
+                                {
+                                  style: {
+                                    background: "var(--primary-soft)",
+                                    color: "var(--primary-text)",
+                                    padding: "4px 11px",
+                                    borderRadius: "999px",
+                                    fontSize: "13px",
+                                    fontWeight: 600,
+                                  },
+                                },
+                                NOMES_CAT[resultado.categoria] || resultado.categoria || "—"
+                              )
+                            ),
+                            e(
+                              "div",
+                              { className: "alert hint" },
+                              e("strong", null, "💡 Pista para o aluno: "),
+                              resultado.pista || "(sem pista)"
+                            ),
+                            resultado.pista_da_valor &&
+                              e(
+                                "div",
+                                { className: "alert quebra" },
+                                "⚠️ Aviso: a pista menciona um valor de x que não estava nas linhas lidas."
+                              ),
+                            e(
+                              "div",
+                              {
+                                style: {
+                                  display: "flex",
+                                  flexWrap: "wrap",
+                                  gap: "10px",
+                                  alignItems: "center",
+                                  marginTop: "14px",
+                                  paddingTop: "14px",
+                                  borderTop: "1px solid var(--border)",
+                                },
+                              },
+                              e("span", { className: "small-muted" }, "Passos 8 e 9 (Revisar categoria):"),
+                              e(
+                                "select",
+                                {
+                                  style: { width: "auto" },
+                                  value: catContestada,
+                                  onChange: (ev) => setCatContestada(ev.target.value),
+                                },
+                                Object.entries(NOMES_CAT).map(([k, v]) => e("option", { key: k, value: k }, v))
+                              ),
+                              e(
+                                "button",
+                                {
+                                  className: "success",
+                                  onClick: registrarNoAtlas,
+                                  disabled: atlasRegistrado,
+                                },
+                                atlasRegistrado
+                                  ? "✓ Registrado no Atlas"
+                                  : "✓ Aceitar e somar no Atlas da Turma"
+                              )
+                            )
+                          )
+                    ),
+
+                    // CONFERÊNCIA COM O GABARITO
+                    resultado.gabarito &&
+                      e(
+                        "div",
+                        { className: "card" },
+                        e("h2", null, "Conferência com o Gabarito"),
+                        e(
+                          "div",
+                          { className: "gab-grid" },
+                          e(
+                            "div",
+                            { className: "gab-item" },
+                            e("div", { className: "small-muted" }, "Linhas exatas"),
+                            e(
+                              "div",
+                              { className: "val" },
+                              `${resultado.gabarito.exatas} de ${resultado.gabarito.total}`
+                            )
+                          ),
+                          e(
+                            "div",
+                            { className: "gab-item" },
+                            e("div", { className: "small-muted" }, `Quebra (${resultado.gabarito.esperado_quebra})`),
+                            e("div", { className: "val" }, resultado.gabarito.loc_ok ? "✅ Certa" : "❌ Errou")
+                          ),
+                          e(
+                            "div",
+                            { className: "gab-item" },
+                            e(
+                              "div",
+                              { className: "small-muted" },
+                              `Tipo (${resultado.gabarito.esperado_tipo.replace("_", " ")})`
+                            ),
+                            e(
+                              "div",
+                              { className: "val" },
+                              resultado.gabarito.tipo_ok === null
+                                ? "— (sem erro)"
+                                : resultado.gabarito.tipo_ok
+                                ? "✅ Certo"
+                                : "❌ Errou"
+                            )
+                          )
+                        )
+                      )
+                  )
+            )
+          )
+        )
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(e(App));
+  </script>
+</body>
+</html>

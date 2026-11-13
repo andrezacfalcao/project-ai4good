@@ -62,8 +62,8 @@ s.addText([
   { text: "quem usa", options: { bold: true, color: C.azul, breakLine: true } },
   { text: "o professor fotografa no celular da turma; o aluno do 7º ano lê a pista e corrige no caderno", options: { breakLine: true } },
 ], { x: 5.3, y: 1.4, w: 4.0, h: 1.2, fontSize: 14, color: C.tinta, margin: 0, valign: "top" });
-s.addText(`tec/.venv/bin/python sem2/demo.py\n  ${IMG_DEMO}`, { x: 5.3, y: 2.75, w: 4.0, h: 0.8, fontFace: MONO, fontSize: 11, color: C.tinta, margin: 0, valign: "top" });
-s.addText("→ terminal", { x: 5.1, y: 4.05, w: 4.4, h: 0.5, fontSize: 18, bold: true, color: C.caneta, margin: 0, align: "right" });
+s.addText(`./tec/site/rodar_react.sh\ntec/.venv/bin/python sem2/demo.py\n  ${IMG_DEMO}`, { x: 5.3, y: 2.65, w: 4.0, h: 0.95, fontFace: MONO, fontSize: 10.5, color: C.tinta, margin: 0, valign: "top" });
+s.addText("→ demo ao vivo", { x: 5.1, y: 4.05, w: 4.4, h: 0.5, fontSize: 18, bold: true, color: C.caneta, margin: 0, align: "right" });
 s.addNotes([
   "FATOS DE APOIO (a fala é sua):",
   `- comando: HF_HUB_OFFLINE=1 tec/.venv/bin/python sem2/demo.py ${IMG_DEMO}`,
@@ -112,7 +112,7 @@ caixa(s, 6.75, 1.3, 2.75, 3.3);
 s.addText("o certo", { x: 6.9, y: 1.4, w: 2.5, h: 0.35, fontSize: 13, bold: true, color: C.verde, margin: 0 });
 s.addText("1: 2x + 5 = 21\n2: 2x = 16\n3: x = 8", { x: 6.9, y: 1.8, w: 2.5, h: 0.85, fontFace: MONO, fontSize: 12, color: C.tinta, margin: 0, valign: "top" });
 s.addText("sem quebra\nnenhuma pista", { x: 6.9, y: 2.7, w: 2.5, h: 0.6, fontSize: 14, bold: true, color: C.verde, margin: 0, valign: "top" });
-marca(s, 3.9, 1.75, 1.6, 0.35);
+marca(s, 3.9, 1.74, 1.75, 0.26);
 legenda(s, "o 5 virou S na leitura, perto da pauta", 3.95, 4.65, 5.5);
 s.addNotes([
   "FATOS DE APOIO (a fala é sua):",
