@@ -1,0 +1,128 @@
+imagens/troca_sinal-01.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-02.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-03.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-04.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/troca_sinal-05.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=distributiva | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/troca_sinal-06.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-07.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-08.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=distributiva | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/troca_sinal-09.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=distributiva | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-10.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-11.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/troca_sinal-12.png: regra=troca_sinal | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/conta-01.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=distributiva
+imagens/conta-02.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/conta-03.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/conta-04.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/conta-05.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/conta-06.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/conta-07.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/conta-08.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/conta-09.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/conta-10.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/conta-11.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=distributiva
+imagens/conta-12.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/distributiva-01.png: regra=distributiva | qwen_atlas=troca_sinal | qwen_explicito=distributiva | gemma_atlas=conta | gemma_explicito=outro
+imagens/distributiva-02.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/distributiva-03.png: regra=distributiva | qwen_atlas=troca_sinal | qwen_explicito=distributiva | gemma_atlas=conta | gemma_explicito=outro
+imagens/distributiva-04.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/distributiva-05.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/distributiva-06.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=troca_sinal | gemma_atlas=distributiva | gemma_explicito=distributiva
+imagens/distributiva-07.png: regra=distributiva | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/distributiva-08.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/distributiva-09.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/distributiva-10.png: regra=distributiva | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/distributiva-11.png: regra=distributiva | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=distributiva
+imagens/distributiva-12.png: regra=distributiva | qwen_atlas=troca_sinal | qwen_explicito=distributiva | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/divisao-01.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=divisao | gemma_explicito=outro
+imagens/divisao-02.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/divisao-03.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=divisao | gemma_explicito=outro
+imagens/divisao-04.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/divisao-05.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=troca_sinal | gemma_atlas=distributiva | gemma_explicito=distributiva
+imagens/divisao-06.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=outro | gemma_explicito=outro
+imagens/divisao-07.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=outro | gemma_explicito=outro
+imagens/divisao-08.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/divisao-09.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=troca_sinal | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/divisao-10.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/divisao-11.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/divisao-12.png: regra=divisao | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=outro | gemma_explicito=outro
+imagens/sem_erro-01.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-02.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-03.png: regra=conta | qwen_atlas=troca_sinal | qwen_explicito=troca_sinal | gemma_atlas=conta | gemma_explicito=outro
+imagens/sem_erro-04.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-05.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-06.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=conta | gemma_explicito=distributiva
+imagens/sem_erro-07.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-08.png: regra=outro | qwen_atlas=troca_sinal | qwen_explicito=conta | gemma_atlas=distributiva | gemma_explicito=outro
+imagens/sem_erro-09.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-10.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-11.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+imagens/sem_erro-12.png: regra=None | qwen_atlas=None | qwen_explicito=None | gemma_atlas=None | gemma_explicito=None
+{
+ "regra": {
+  "acertos_tipo_48": 30,
+  "total_com_erro": 48,
+  "acertos_julgaveis": 30,
+  "julgaveis": 37,
+  "falsas_acusacoes": 3,
+  "sem_erro": 12,
+  "respondeu_outro": 8,
+  "pistas_com_resposta": 0,
+  "mediana_ms": 14.24304200190818,
+  "tipo_48": "62% [48%–77%]"
+ },
+ "qwen_atlas": {
+  "acertos_tipo_48": 11,
+  "total_com_erro": 48,
+  "acertos_julgaveis": 11,
+  "julgaveis": 37,
+  "falsas_acusacoes": 3,
+  "sem_erro": 12,
+  "respondeu_outro": 0,
+  "pistas_com_resposta": 4,
+  "mediana_ms": 3445.2379165013554,
+  "tipo_48": "23% [12%–35%]"
+ },
+ "qwen_explicito": {
+  "acertos_tipo_48": 11,
+  "total_com_erro": 48,
+  "acertos_julgaveis": 11,
+  "julgaveis": 37,
+  "falsas_acusacoes": 3,
+  "sem_erro": 12,
+  "respondeu_outro": 0,
+  "pistas_com_resposta": 0,
+  "mediana_ms": 2547.661332995631,
+  "tipo_48": "23% [12%–35%]"
+ },
+ "gemma_atlas": {
+  "acertos_tipo_48": 12,
+  "total_com_erro": 48,
+  "acertos_julgaveis": 12,
+  "julgaveis": 37,
+  "falsas_acusacoes": 3,
+  "sem_erro": 12,
+  "respondeu_outro": 3,
+  "pistas_com_resposta": 0,
+  "mediana_ms": 2538.063499996497,
+  "tipo_48": "25% [12%–38%]"
+ },
+ "gemma_explicito": {
+  "acertos_tipo_48": 5,
+  "total_com_erro": 48,
+  "acertos_julgaveis": 5,
+  "julgaveis": 37,
+  "falsas_acusacoes": 3,
+  "sem_erro": 12,
+  "respondeu_outro": 16,
+  "pistas_com_resposta": 0,
+  "mediana_ms": 3490.6357709987788,
+  "tipo_48": "10% [2%–21%]"
+ },
+ "diferenca_pareada_qwen_explicito-regra": "-0.396 [-0.521–-0.250]",
+ "diferenca_pareada_gemma_explicito-regra": "-0.521 [-0.667–-0.375]",
+ "diferenca_pareada_qwen_explicito-qwen_atlas": "+0.000 [-0.188–+0.208]",
+ "diferenca_pareada_gemma_explicito-gemma_atlas": "-0.146 [-0.292–+0.000]",
+ "diferenca_pareada_qwen_atlas-regra": "-0.396 [-0.562–-0.208]",
+ "diferenca_pareada_gemma_atlas-regra": "-0.375 [-0.521–-0.208]"
+}

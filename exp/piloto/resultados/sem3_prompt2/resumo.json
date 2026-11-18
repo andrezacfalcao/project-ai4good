@@ -1,0 +1,273 @@
+{
+ "executado_em": "2026-11-18T15:56:31.019412-03:00",
+ "python": "3.14.6",
+ "plataforma": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+ "condicoes": {
+  "regra": {
+   "modelo": null,
+   "prompt": "explicito"
+  },
+  "qwen_atlas": {
+   "modelo": "qwen2.5:1.5b",
+   "prompt": "atlas"
+  },
+  "qwen_explicito": {
+   "modelo": "qwen2.5:1.5b",
+   "prompt": "explicito"
+  },
+  "gemma_atlas": {
+   "modelo": "gemma3:1b",
+   "prompt": "atlas"
+  },
+  "gemma_explicito": {
+   "modelo": "gemma3:1b",
+   "prompt": "explicito"
+  }
+ },
+ "fonte_transcricoes": "resultados/e1_casos.jsonl",
+ "condicao": "Atlas completo, modelo já usado",
+ "semente_bootstrap": 2026,
+ "reamostragens": 2000,
+ "nota": "Diagnóstico do instrumento em conjunto de desenvolvimento: o PROMPT_EXPLICITO (emenda 7) foi escrito depois de ver os resultados da manhã de 18/11; as 60 transcrições já foram vistas no piloto e no ensaio da manhã, e os erros injetados são as correções típicas que a regra testa, favorecendo a regra por construção. A comparação pré-registrada é a do dia 25/11, em resoluções novas, com o PROMPT_EXPLICITO registrado em emenda antes de rodar. Mesmo esquema JSON, temperatura 0 e aquecimento descartado por condição; a regra só é chamada quando o SymPy acha quebra, como no piloto.",
+ "resumo": {
+  "regra": {
+   "acertos_tipo_48": 30,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 30,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 8,
+   "pistas_com_resposta": 0,
+   "mediana_ms": 14.24304200190818,
+   "tipo_48": "62% [48%–77%]"
+  },
+  "qwen_atlas": {
+   "acertos_tipo_48": 11,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 11,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 0,
+   "pistas_com_resposta": 4,
+   "mediana_ms": 3445.2379165013554,
+   "tipo_48": "23% [12%–35%]"
+  },
+  "qwen_explicito": {
+   "acertos_tipo_48": 11,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 11,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 0,
+   "pistas_com_resposta": 0,
+   "mediana_ms": 2547.661332995631,
+   "tipo_48": "23% [12%–35%]"
+  },
+  "gemma_atlas": {
+   "acertos_tipo_48": 12,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 12,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 3,
+   "pistas_com_resposta": 0,
+   "mediana_ms": 2538.063499996497,
+   "tipo_48": "25% [12%–38%]"
+  },
+  "gemma_explicito": {
+   "acertos_tipo_48": 5,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 5,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 16,
+   "pistas_com_resposta": 0,
+   "mediana_ms": 3490.6357709987788,
+   "tipo_48": "10% [2%–21%]"
+  },
+  "diferenca_pareada_qwen_explicito-regra": "-0.396 [-0.521–-0.250]",
+  "diferenca_pareada_gemma_explicito-regra": "-0.521 [-0.667–-0.375]",
+  "diferenca_pareada_qwen_explicito-qwen_atlas": "+0.000 [-0.188–+0.208]",
+  "diferenca_pareada_gemma_explicito-gemma_atlas": "-0.146 [-0.292–+0.000]",
+  "diferenca_pareada_qwen_atlas-regra": "-0.396 [-0.562–-0.208]",
+  "diferenca_pareada_gemma_atlas-regra": "-0.375 [-0.521–-0.208]"
+ },
+ "matriz_de_confusao": {
+  "regra": {
+   "troca_sinal": {
+    "troca_sinal": 7,
+    "outro": 3,
+    "(sem quebra)": 1,
+    "conta": 1
+   },
+   "conta": {
+    "conta": 8,
+    "(sem quebra)": 4
+   },
+   "distributiva": {
+    "distributiva": 6,
+    "(sem quebra)": 3,
+    "outro": 3
+   },
+   "divisao": {
+    "divisao": 9,
+    "(sem quebra)": 3
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "conta": 1,
+    "outro": 2
+   }
+  },
+  "qwen_atlas": {
+   "troca_sinal": {
+    "troca_sinal": 11,
+    "(sem quebra)": 1
+   },
+   "conta": {
+    "troca_sinal": 8,
+    "(sem quebra)": 4
+   },
+   "distributiva": {
+    "troca_sinal": 9,
+    "(sem quebra)": 3
+   },
+   "divisao": {
+    "troca_sinal": 9,
+    "(sem quebra)": 3
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "troca_sinal": 3
+   }
+  },
+  "qwen_explicito": {
+   "troca_sinal": {
+    "conta": 8,
+    "(sem quebra)": 1,
+    "distributiva": 3
+   },
+   "conta": {
+    "conta": 8,
+    "(sem quebra)": 4
+   },
+   "distributiva": {
+    "distributiva": 3,
+    "(sem quebra)": 3,
+    "conta": 5,
+    "troca_sinal": 1
+   },
+   "divisao": {
+    "conta": 7,
+    "(sem quebra)": 3,
+    "troca_sinal": 2
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "troca_sinal": 1,
+    "conta": 2
+   }
+  },
+  "gemma_atlas": {
+   "troca_sinal": {
+    "conta": 9,
+    "(sem quebra)": 1,
+    "distributiva": 2
+   },
+   "conta": {
+    "distributiva": 2,
+    "(sem quebra)": 4,
+    "conta": 6
+   },
+   "distributiva": {
+    "conta": 5,
+    "(sem quebra)": 3,
+    "distributiva": 4
+   },
+   "divisao": {
+    "divisao": 2,
+    "(sem quebra)": 3,
+    "distributiva": 4,
+    "outro": 3
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "conta": 2,
+    "distributiva": 1
+   }
+  },
+  "gemma_explicito": {
+   "troca_sinal": {
+    "distributiva": 9,
+    "(sem quebra)": 1,
+    "outro": 2
+   },
+   "conta": {
+    "distributiva": 8,
+    "(sem quebra)": 4
+   },
+   "distributiva": {
+    "outro": 4,
+    "(sem quebra)": 3,
+    "distributiva": 5
+   },
+   "divisao": {
+    "outro": 8,
+    "(sem quebra)": 3,
+    "distributiva": 1
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "outro": 2,
+    "distributiva": 1
+   }
+  }
+ },
+ "ollama_ps": {
+  "models": [
+   {
+    "name": "gemma3:1b",
+    "model": "gemma3:1b",
+    "size": 866889235,
+    "digest": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "gemma3",
+     "families": [
+      "gemma3"
+     ],
+     "parameter_size": "999.89M",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-11-18T16:01:30.723893-03:00",
+    "size_vram": 866889235,
+    "context_length": 4096
+   },
+   {
+    "name": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "size": 1111259872,
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "qwen2",
+     "families": [
+      "qwen2"
+     ],
+     "parameter_size": "1.5B",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-11-18T16:01:24.397567-03:00",
+    "size_vram": 1111259872,
+    "context_length": 4096
+   }
+  ]
+ }
+}
