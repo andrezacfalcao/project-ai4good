@@ -1,0 +1,175 @@
+{
+ "executado_em": "2026-11-18T14:29:22.351277-03:00",
+ "python": "3.14.6",
+ "plataforma": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+ "modelos": {
+  "qwen": "qwen2.5:1.5b",
+  "gemma": "gemma3:1b"
+ },
+ "fonte_transcricoes": "resultados/e1_casos.jsonl",
+ "condicao": "Atlas completo, modelo já usado",
+ "semente_bootstrap": 2026,
+ "reamostragens": 2000,
+ "nota": "Sessenta transcrições reais do TrOCR gravadas no piloto; as três condições recebem o mesmo estado, o mesmo prompt e o mesmo esquema; temperatura 0 e um aquecimento descartado por modelo. Aviso: as 60 já foram vistas pelo Qwen no piloto e os erros injetados são exatamente as correções típicas, então o ensaio favorece a regra por construção; a comparação pré-registrada continua sendo a do dia 25/11, em resoluções novas. A regra só é chamada quando o SymPy acha quebra, como no piloto.",
+ "resumo": {
+  "regra": {
+   "acertos_tipo_48": 30,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 30,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 8,
+   "pistas_com_resposta": 0,
+   "mediana_ms": 15.142728996579535,
+   "tipo_48": "62% [48%–77%]"
+  },
+  "qwen": {
+   "acertos_tipo_48": 11,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 11,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 0,
+   "pistas_com_resposta": 4,
+   "mediana_ms": 3030.5219375004526,
+   "tipo_48": "23% [12%–35%]"
+  },
+  "gemma": {
+   "acertos_tipo_48": 12,
+   "total_com_erro": 48,
+   "acertos_julgaveis": 12,
+   "julgaveis": 37,
+   "falsas_acusacoes": 3,
+   "sem_erro": 12,
+   "respondeu_outro": 3,
+   "pistas_com_resposta": 0,
+   "mediana_ms": 2347.7877499972237,
+   "tipo_48": "25% [12%–38%]"
+  },
+  "diferenca_pareada_qwen-regra": "-0.396 [-0.562–-0.208]",
+  "diferenca_pareada_gemma-regra": "-0.375 [-0.521–-0.208]",
+  "diferenca_pareada_gemma-qwen": "+0.021 [-0.188–+0.208]"
+ },
+ "matriz_de_confusao": {
+  "regra": {
+   "troca_sinal": {
+    "troca_sinal": 7,
+    "outro": 3,
+    "(sem quebra)": 1,
+    "conta": 1
+   },
+   "conta": {
+    "conta": 8,
+    "(sem quebra)": 4
+   },
+   "distributiva": {
+    "distributiva": 6,
+    "(sem quebra)": 3,
+    "outro": 3
+   },
+   "divisao": {
+    "divisao": 9,
+    "(sem quebra)": 3
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "conta": 1,
+    "outro": 2
+   }
+  },
+  "qwen": {
+   "troca_sinal": {
+    "troca_sinal": 11,
+    "(sem quebra)": 1
+   },
+   "conta": {
+    "troca_sinal": 8,
+    "(sem quebra)": 4
+   },
+   "distributiva": {
+    "troca_sinal": 9,
+    "(sem quebra)": 3
+   },
+   "divisao": {
+    "troca_sinal": 9,
+    "(sem quebra)": 3
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "troca_sinal": 3
+   }
+  },
+  "gemma": {
+   "troca_sinal": {
+    "conta": 9,
+    "(sem quebra)": 1,
+    "distributiva": 2
+   },
+   "conta": {
+    "distributiva": 2,
+    "(sem quebra)": 4,
+    "conta": 6
+   },
+   "distributiva": {
+    "conta": 5,
+    "(sem quebra)": 3,
+    "distributiva": 4
+   },
+   "divisao": {
+    "divisao": 2,
+    "(sem quebra)": 3,
+    "distributiva": 4,
+    "outro": 3
+   },
+   "sem_erro": {
+    "(sem quebra)": 9,
+    "conta": 2,
+    "distributiva": 1
+   }
+  }
+ },
+ "ollama_ps": {
+  "models": [
+   {
+    "name": "gemma3:1b",
+    "model": "gemma3:1b",
+    "size": 866889235,
+    "digest": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "gemma3",
+     "families": [
+      "gemma3"
+     ],
+     "parameter_size": "999.89M",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-11-18T14:34:22.198305-03:00",
+    "size_vram": 866889235,
+    "context_length": 4096
+   },
+   {
+    "name": "qwen2.5:1.5b",
+    "model": "qwen2.5:1.5b",
+    "size": 1111259872,
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "qwen2",
+     "families": [
+      "qwen2"
+     ],
+     "parameter_size": "1.5B",
+     "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-11-18T14:34:19.798941-03:00",
+    "size_vram": 1111259872,
+    "context_length": 4096
+   }
+  ]
+ }
+}
