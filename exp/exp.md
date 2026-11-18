@@ -234,6 +234,37 @@ acusaram categorias com aparência de certeza. Os tempos são exploratórios, no
 modelos carregados. O ensaio não muda os limiares nem a decisão pré-registrada: no dia 25, contra
 cadernos reais, o Qwen precisa ganhar da regra para ficar.
 
+**emenda 7, 18/11/2026, código commitado antes de rodar o diagnóstico:** refeito o prompt de classificação
+dos SLM ([`comparar_sem3.py`](piloto/comparar_sem3.py), commit
+[`7249908`](https://github.com/andrezacfalcao/project-ai4good/commit/7249908)): o `PROMPT_EXPLICITO`
+faz o mesmo papel do prompt do piloto, com o procedimento de decisão passo a passo (comparar as duas
+linhas, refazer a passagem em pensamento, comparar com a linha do aluno), regras explícitas para a
+pista e um exemplo por categoria — nenhum exemplo entrega a resposta (não dá o x nem a linha
+corrigida) e todos usam coeficientes fora do intervalo do gerador (a de 2 a 6). Escrito **depois** de
+ver os resultados da emenda 6 e registrado em commit antes de rodar: é diagnóstico de instrumento em
+conjunto de desenvolvimento, não a comparação pré-registrada. Resultado
+([`resultados/sem3_prompt2/`](piloto/resultados/sem3_prompt2/)):
+
+| condição | acerto do tipo (48 com erro) | pistas com a resposta | respondeu `outro` |
+|:--|--:|--:|--:|
+| regra das correções típicas | 62% [48%–77%] | 0 | 8 |
+| Qwen 1.5B, prompt do piloto | 23% [12%–35%] | 4 | 0 |
+| Qwen 1.5B, prompt explícito | 23% [12%–35%] | **0** | 0 |
+| Gemma 3 1B, prompt do piloto | 25% [12%–38%] | 0 | 3 |
+| Gemma 3 1B, prompt explícito | 10% [2%–21%] | 0 | 16 |
+
+O que o prompt novo fez e o que não fez. **Não melhorou a classificação de nenhum SLM**: o Qwen repetiu
+23% (diferença pareada 0,000 [−0,188–+0,208]) — mas a âncora dele mudou: com o prompt do piloto chamou
+de troca de sinal os 37 erros classificados; com o explícito passou a chamar de `conta` (acertou os 8
+julgáveis de conta, e chamou de conta 8 trocas de sinal, 7 divisões e 5 distributivas). O Gemma caiu
+para 10%, respondendo `outro` em 16 dos 37 julgáveis: a categoria de escape virou o chute dele. O
+procedimento explícito e os exemplos movem o viés, não criam a capacidade de refazer a conta que a
+decisão exige. **O que o prompt novo consertou foi a segurança da pista**: o Qwen, que vazava a resposta
+em 4 pistas com o prompt do piloto, não vazou nenhuma com as regras explícitas. Por isso o dia 25 usa
+o `PROMPT_EXPLICITO` nos braços SLM: pelo critério pré-registrado "nenhuma pista com a resposta", é o
+instrumento mais seguro, ainda que não melhore o tipo. A hipótese do § 2.4 (prompt sem o texto do
+SymPy, que no piloto deu 48%) continua registrada como braço do dia 25.
+
 ## 3 · E2 · o aluno aprende mais com a pista do que com o gabarito
 
 ### 3.1 · hipótese, linhas de base e o número que derruba
