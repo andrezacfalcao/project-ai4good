@@ -204,6 +204,36 @@ da aluna duas vezes, por falta de memória. Não há nenhum número dele. O comp
 mesmos casos, e a comparação com um modelo que lê a foto direto fica para o experimento real, numa máquina
 com mais memória, ou com uma versão menor registrada em nova emenda antes de rodar.
 
+**emenda 6, 18/11/2026, código commitado antes de rodar:** implementada a regra das correções típicas
+prevista na emenda 3 ([`regra_tipica.py`](piloto/regra_tipica.py), commit
+[`ad75f9d`](https://github.com/andrezacfalcao/project-ai4good/commit/ad75f9d)): na linha da quebra, o
+SymPy reconstrói o sinal devolvido, a distributiva refeita, a divisão refeita e a conta refeita, e a
+categoria é a da reconstrução que fica igual à linha do aluno; quando nada encaixa, a regra responde
+`outro`, com a pista que chama o professor. Junto,
+[`comparar_sem3.py`](piloto/comparar_sem3.py) ensaiou, nas mesmas 60 transcrições gravadas do piloto
+(`e1_casos.jsonl`, condição "Atlas completo, modelo já usado"), a regra, o Qwen 1.5B e um segundo SLM
+aberto: o pedido era o Gemma 3n, cujo manifesto exige Ollama mais novo que o 0.32.1 instalado, então
+entrou o **Gemma 3 1B**, com o mesmo prompt e o mesmo esquema do piloto e aquecimento descartado.
+**Aviso de desenho, dito antes de rodar:** as 60 já foram vistas pelo Qwen no piloto, e os erros
+injetados são exatamente as correções típicas que a regra testa, então o ensaio favorece a regra por
+construção; a comparação pré-registrada continua sendo a do dia 25/11, em resoluções novas. Resultado
+colado como saiu ([`resultados/sem3/`](piloto/resultados/sem3/)):
+
+| condição | acerto do tipo (48 com erro) | julgáveis (com quebra) | falsas acusações (12 sem erro) | pistas com a resposta | mediana |
+|:--|--:|--:|--:|--:|--:|
+| regra das correções típicas | 62% [48%–77%] | 30/37 | 3 de 12 | 0 | 15 ms |
+| Qwen 2.5 1.5B | 23% [12%–35%] | 11/37 | 3 de 12 | 4 | 3,0 s |
+| Gemma 3 1B | 25% [12%–38%] | 12/37 | 3 de 12 | 0 | 2,3 s |
+
+Diferença pareada: Qwen − regra **−0,396 [−0,562–−0,208]**; Gemma − regra **−0,375 [−0,521–−0,208]**;
+Gemma − Qwen +0,021 [−0,188–+0,208]. O Qwen repetiu o padrão do piloto: chamou de troca de sinal os 37
+erros que classificou (os mesmos 23% de 04/11) e nunca respondeu `outro`; 4 pistas deram a resposta. O
+Gemma espalhou as respostas (conta em 9 das 12 troca de sinal) e empatou com o Qwen. No caso da folha
+pautada em que o 5 virou S (`sem_erro-06.png`, aluno certo), a regra respondeu `outro` e os dois SLM
+acusaram categorias com aparência de certeza. Os tempos são exploratórios, no Mac da aluna com os dois
+modelos carregados. O ensaio não muda os limiares nem a decisão pré-registrada: no dia 25, contra
+cadernos reais, o Qwen precisa ganhar da regra para ficar.
+
 ## 3 · E2 · o aluno aprende mais com a pista do que com o gabarito
 
 ### 3.1 · hipótese, linhas de base e o número que derruba
