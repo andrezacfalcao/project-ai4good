@@ -11,6 +11,7 @@ aluna (WSL2, i5-13450HX, 16 GB, RTX 4050), com o ambiente `tec/.venv` e o Ollama
 | [piloto_e1.py](piloto_e1.py) | o piloto do E1: Atlas completo e ablações, com intervalo de 95% |
 | [regra_tipica.py](regra_tipica.py) | a regra das correções típicas da emenda 3: o SymPy reconstrói o sinal devolvido, a distributiva, a divisão e a conta na linha da quebra (emenda 6) |
 | [comparar_sem3.py](comparar_sem3.py) | ensaio do sem3: regra × Qwen 1.5B × Gemma 3 1B nas 60 transcrições gravadas do piloto (emenda 6) |
+| [site_sem3.py](site_sem3.py) | site do ensaio: o pipeline com os três nomeadores lado a lado, gabarito conferido depois e passo 5 (`rodar_site_sem3.sh`, porta 8503) |
 | [recontar_pistas.py](recontar_pistas.py) | emenda 2 do E1: recontagem das pistas com a resposta, sem rodar os modelos de novo |
 | [piloto_e2.py](piloto_e2.py) | o piloto do E2, primeira versão: protocolo testado com persona de IA |
 | [piloto_e2_v2.py](piloto_e2_v2.py) | o piloto do E2, segunda versão, com os defeitos da primeira corrigidos (emenda 4) |
