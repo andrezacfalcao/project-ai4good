@@ -265,6 +265,27 @@ o `PROMPT_EXPLICITO` nos braços SLM: pelo critério pré-registrado "nenhuma pi
 instrumento mais seguro, ainda que não melhore o tipo. A hipótese do § 2.4 (prompt sem o texto do
 SymPy, que no piloto deu 48%) continua registrada como braço do dia 25.
 
+**emenda 8, 18/11/2026, antes de rodar o dia 25:** a aluna não conseguiu, nesta data, acesso nem à
+turma do 7º ano nem a professores para o gabarito. O ensaio de 25/11 passa a ser **sem pessoas**,
+como a folha do seminário autoriza ("casos que você monta"), em dois conjuntos novos com gabarito
+conhecido **por construção** e commitados antes de rodar: (1) **conjunto A** — nova leva do mesmo
+gerador com **semente nova** (60 resoluções, conjunto nunca visto pelos modelos, atendendo ao item 3
+do "que mudou no desenho por causa dele": "num conjunto novo de resoluções"); (2) **conjunto B** —
+~24 a 30 resoluções **escritas à mão pela própria aluna**, metade em folha limpa e metade pautada,
+erros induzidos por folha de desenho escrita antes, fotografadas em condições reais de celular; a
+transcrição verdadeira de cada caso é conferida pelo SymPy antes de rodar (a linha da quebra é
+matemática, não opinião). As três condições (regra, Qwen e Gemma com o `PROMPT_EXPLICITO`), os
+limiares e as métricas **não mudam**; o julgamento de pistas fica nos detectores automáticos
+(vazamento e categoria contra o gabarito). A metodologia continua a do molde (Song et al.:
+taxonomia fixada antes, gabarito, comparação por categoria, sem treino), com a diferença declarada:
+lá o gabarito é anotado por especialistas sobre escrita real de aluno; aqui é conhecido por
+construção, e o gabarito nunca é enviado aos modelos. Limites declarados: a letra do conjunto B é
+adulta e treinada (mais legível que a de um aluno de 12 anos), seus erros são induzidos e não
+naturais, e a conferência do aluno (passo 5) não é medida nesta data. O desenho de pesquisa deste §
+(turma real do 7º ano, gabarito por dois professores com κ de Cohen, TCLE/TALE/CEP) permanece para
+quando houver parceria com escola. A decisão pré-registrada não muda: se o SLM não ganhar da regra
+nos conjuntos novos, ele sai do passo 7.
+
 ## 3 · E2 · o aluno aprende mais com a pista do que com o gabarito
 
 ### 3.1 · hipótese, linhas de base e o número que derruba
