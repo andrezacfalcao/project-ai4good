@@ -7,6 +7,11 @@ Avaliação empírica da pipeline do **Atlas do Erro** sobre o split `middle` (7
 
 ## Arquivos
 
+**Experimento adicional de 07/12/2026:** [classificação V3](classificacao_v3/README.md)
+compara regex, reconstrução simbólica e árvores pequenas nas mesmas transcrições,
+com predições fora do treino. A classificação é apenas uma etapa do fluxo web de
+tentativas e pistas da IA; o ensaio não mede qualidade das pistas.
+
 | Arquivo | Função |
 |:---|:---|
 | [`categorias.py`](categorias.py) | Taxonomia oficial das 7 categorias do ScratchMath (chinês, inglês, português) e mapeamento determinístico da Regra |

@@ -1,0 +1,10 @@
+|--- antes_numeros <= 1.50
+|   |--- class: erro_estrategia
+|--- antes_numeros >  1.50
+|   |--- depois_menos <= 0.50
+|   |   |--- class: lacuna_conhecimento
+|   |--- depois_menos >  0.50
+|   |   |--- antes_menos <= 2.50
+|   |   |   |--- class: erro_calculo
+|   |   |--- antes_menos >  2.50
+|   |   |   |--- class: erro_atencao

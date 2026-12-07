@@ -1,0 +1,10 @@
+|--- antes_parenteses <= 1.50
+|   |--- antes_menos <= 1.50
+|   |   |--- class: erro_calculo
+|   |--- antes_menos >  1.50
+|   |   |--- antes_x <= 2.50
+|   |   |   |--- class: erro_atencao
+|   |   |--- antes_x >  2.50
+|   |   |   |--- class: erro_atencao
+|--- antes_parenteses >  1.50
+|   |--- class: erro_transcricao

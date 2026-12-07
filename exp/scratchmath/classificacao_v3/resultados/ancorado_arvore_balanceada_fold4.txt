@@ -1,0 +1,10 @@
+|--- antes_tamanho <= 5.50
+|   |--- class: erro_estrategia
+|--- antes_tamanho >  5.50
+|   |--- depois_tamanho <= 3.50
+|   |   |--- class: lacuna_conhecimento
+|   |--- depois_tamanho >  3.50
+|   |   |--- depois_coef_modulo <= 1.58
+|   |   |   |--- class: erro_calculo
+|   |   |--- depois_coef_modulo >  1.58
+|   |   |   |--- class: erro_atencao

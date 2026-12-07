@@ -1,0 +1,16 @@
+|--- depois_numeros <= 4.50
+|   |--- antes_tamanho <= 13.50
+|   |   |--- depois_x_isolado <= 0.50
+|   |   |   |--- class: erro_atencao
+|   |   |--- depois_x_isolado >  0.50
+|   |   |   |--- class: erro_calculo
+|   |--- antes_tamanho >  13.50
+|   |   |--- depois_tamanho <= 5.50
+|   |   |   |--- class: erro_calculo
+|   |   |--- depois_tamanho >  5.50
+|   |   |   |--- class: erro_calculo
+|--- depois_numeros >  4.50
+|   |--- antes_menos <= 2.50
+|   |   |--- class: erro_transcricao
+|   |--- antes_menos >  2.50
+|   |   |--- class: erro_atencao

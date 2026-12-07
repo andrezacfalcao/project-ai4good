@@ -1,0 +1,10 @@
+|--- antes_parenteses <= 1.50
+|   |--- depois_numeros <= 4.00
+|   |   |--- antes_tamanho <= 13.50
+|   |   |   |--- class: erro_atencao
+|   |   |--- antes_tamanho >  13.50
+|   |   |   |--- class: erro_calculo
+|   |--- depois_numeros >  4.00
+|   |   |--- class: erro_atencao
+|--- antes_parenteses >  1.50
+|   |--- class: erro_transcricao

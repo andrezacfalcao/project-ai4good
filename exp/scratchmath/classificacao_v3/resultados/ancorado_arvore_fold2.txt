@@ -1,0 +1,16 @@
+|--- depois_x_isolado <= 0.50
+|   |--- antes_parenteses <= 0.50
+|   |   |--- depois_numeros <= 4.50
+|   |   |   |--- class: erro_calculo
+|   |   |--- depois_numeros >  4.50
+|   |   |   |--- class: erro_atencao
+|   |--- antes_parenteses >  0.50
+|   |   |--- class: erro_calculo
+|--- depois_x_isolado >  0.50
+|   |--- antes_const_sinal <= 0.50
+|   |   |--- antes_x <= 1.50
+|   |   |   |--- class: erro_transcricao
+|   |   |--- antes_x >  1.50
+|   |   |   |--- class: erro_calculo
+|   |--- antes_const_sinal >  0.50
+|   |   |--- class: erro_calculo

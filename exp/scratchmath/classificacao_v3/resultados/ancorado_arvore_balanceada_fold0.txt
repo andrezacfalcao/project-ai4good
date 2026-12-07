@@ -1,0 +1,10 @@
+|--- depois_tamanho <= 3.50
+|   |--- class: lacuna_conhecimento
+|--- depois_tamanho >  3.50
+|   |--- antes_tamanho <= 6.50
+|   |   |--- class: erro_estrategia
+|   |--- antes_tamanho >  6.50
+|   |   |--- depois_mais <= 0.50
+|   |   |   |--- class: erro_atencao
+|   |   |--- depois_mais >  0.50
+|   |   |   |--- class: erro_transcricao

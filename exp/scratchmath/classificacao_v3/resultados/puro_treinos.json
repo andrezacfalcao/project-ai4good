@@ -1,0 +1,280 @@
+[
+  {
+    "metodo": "arvore",
+    "fold": 0,
+    "treino_idx": [
+      2,
+      7,
+      96,
+      100,
+      103,
+      104,
+      106,
+      115,
+      116,
+      228
+    ],
+    "teste_idx": [
+      6,
+      98,
+      110,
+      125,
+      238
+    ],
+    "classes_treino": {
+      "erro_atencao": 5,
+      "erro_calculo": 5
+    }
+  },
+  {
+    "metodo": "arvore",
+    "fold": 1,
+    "treino_idx": [
+      2,
+      6,
+      96,
+      98,
+      100,
+      103,
+      104,
+      106,
+      110,
+      116,
+      125,
+      228,
+      238
+    ],
+    "teste_idx": [
+      7,
+      115
+    ],
+    "classes_treino": {
+      "erro_atencao": 7,
+      "erro_transcricao": 1,
+      "erro_calculo": 5
+    }
+  },
+  {
+    "metodo": "arvore",
+    "fold": 2,
+    "treino_idx": [
+      6,
+      7,
+      96,
+      98,
+      100,
+      103,
+      104,
+      106,
+      110,
+      115,
+      116,
+      125,
+      228,
+      238
+    ],
+    "teste_idx": [
+      2
+    ],
+    "classes_treino": {
+      "erro_transcricao": 1,
+      "erro_calculo": 7,
+      "erro_atencao": 6
+    }
+  },
+  {
+    "metodo": "arvore",
+    "fold": 3,
+    "treino_idx": [
+      2,
+      6,
+      7,
+      98,
+      100,
+      103,
+      106,
+      110,
+      115,
+      116,
+      125,
+      238
+    ],
+    "teste_idx": [
+      96,
+      104,
+      228
+    ],
+    "classes_treino": {
+      "erro_atencao": 5,
+      "erro_transcricao": 1,
+      "erro_calculo": 6
+    }
+  },
+  {
+    "metodo": "arvore",
+    "fold": 4,
+    "treino_idx": [
+      2,
+      6,
+      7,
+      96,
+      98,
+      104,
+      110,
+      115,
+      125,
+      228,
+      238
+    ],
+    "teste_idx": [
+      100,
+      103,
+      106,
+      116
+    ],
+    "classes_treino": {
+      "erro_atencao": 5,
+      "erro_transcricao": 1,
+      "erro_calculo": 5
+    }
+  },
+  {
+    "metodo": "arvore_balanceada",
+    "fold": 0,
+    "treino_idx": [
+      2,
+      7,
+      96,
+      100,
+      103,
+      104,
+      106,
+      115,
+      116,
+      228
+    ],
+    "teste_idx": [
+      6,
+      98,
+      110,
+      125,
+      238
+    ],
+    "classes_treino": {
+      "erro_atencao": 5,
+      "erro_calculo": 5
+    }
+  },
+  {
+    "metodo": "arvore_balanceada",
+    "fold": 1,
+    "treino_idx": [
+      2,
+      6,
+      96,
+      98,
+      100,
+      103,
+      104,
+      106,
+      110,
+      116,
+      125,
+      228,
+      238
+    ],
+    "teste_idx": [
+      7,
+      115
+    ],
+    "classes_treino": {
+      "erro_atencao": 7,
+      "erro_transcricao": 1,
+      "erro_calculo": 5
+    }
+  },
+  {
+    "metodo": "arvore_balanceada",
+    "fold": 2,
+    "treino_idx": [
+      6,
+      7,
+      96,
+      98,
+      100,
+      103,
+      104,
+      106,
+      110,
+      115,
+      116,
+      125,
+      228,
+      238
+    ],
+    "teste_idx": [
+      2
+    ],
+    "classes_treino": {
+      "erro_transcricao": 1,
+      "erro_calculo": 7,
+      "erro_atencao": 6
+    }
+  },
+  {
+    "metodo": "arvore_balanceada",
+    "fold": 3,
+    "treino_idx": [
+      2,
+      6,
+      7,
+      98,
+      100,
+      103,
+      106,
+      110,
+      115,
+      116,
+      125,
+      238
+    ],
+    "teste_idx": [
+      96,
+      104,
+      228
+    ],
+    "classes_treino": {
+      "erro_atencao": 5,
+      "erro_transcricao": 1,
+      "erro_calculo": 6
+    }
+  },
+  {
+    "metodo": "arvore_balanceada",
+    "fold": 4,
+    "treino_idx": [
+      2,
+      6,
+      7,
+      96,
+      98,
+      104,
+      110,
+      115,
+      125,
+      228,
+      238
+    ],
+    "teste_idx": [
+      100,
+      103,
+      106,
+      116
+    ],
+    "classes_treino": {
+      "erro_atencao": 5,
+      "erro_transcricao": 1,
+      "erro_calculo": 5
+    }
+  }
+]

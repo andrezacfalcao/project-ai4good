@@ -1,0 +1,10 @@
+|--- depois_tamanho <= 22.50
+|   |--- depois_numeros <= 2.50
+|   |   |--- class: erro_atencao
+|   |--- depois_numeros >  2.50
+|   |   |--- depois_coef_modulo <= 6.00
+|   |   |   |--- class: erro_calculo
+|   |   |--- depois_coef_modulo >  6.00
+|   |   |   |--- class: erro_atencao
+|--- depois_tamanho >  22.50
+|   |--- class: erro_transcricao

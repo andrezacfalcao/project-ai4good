@@ -1,0 +1,7 @@
+|--- antes_menos <= 1.50
+|   |--- class: erro_calculo
+|--- antes_menos >  1.50
+|   |--- depois_numeros <= 5.50
+|   |   |--- class: erro_atencao
+|   |--- depois_numeros >  5.50
+|   |   |--- class: erro_atencao

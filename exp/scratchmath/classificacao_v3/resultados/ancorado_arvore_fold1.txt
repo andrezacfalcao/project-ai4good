@@ -1,0 +1,10 @@
+|--- depois_coef_modulo <= 16.00
+|   |--- depois_coef_sinal <= 0.50
+|   |   |--- class: erro_atencao
+|   |--- depois_coef_sinal >  0.50
+|   |   |--- antes_coef_modulo <= 5.00
+|   |   |   |--- class: erro_calculo
+|   |   |--- antes_coef_modulo >  5.00
+|   |   |   |--- class: erro_calculo
+|--- depois_coef_modulo >  16.00
+|   |--- class: erro_atencao

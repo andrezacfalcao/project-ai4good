@@ -1,0 +1,13 @@
+|--- antes_tamanho <= 6.50
+|   |--- class: erro_estrategia
+|--- antes_tamanho >  6.50
+|   |--- antes_coef_modulo <= 5.00
+|   |   |--- antes_coef_modulo <= 2.50
+|   |   |   |--- class: erro_atencao
+|   |   |--- antes_coef_modulo >  2.50
+|   |   |   |--- class: erro_transcricao
+|   |--- antes_coef_modulo >  5.00
+|   |   |--- depois_x_isolado <= 0.50
+|   |   |   |--- class: erro_atencao
+|   |   |--- depois_x_isolado >  0.50
+|   |   |   |--- class: erro_calculo

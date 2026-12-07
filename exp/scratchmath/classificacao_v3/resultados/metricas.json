@@ -1,0 +1,1748 @@
+{
+  "resultados": {
+    "ancorado": {
+      "regra_v2": {
+        "acertos": 7,
+        "n": 57,
+        "acuracia": 0.12280701754385964,
+        "respondidos": 21,
+        "cobertura": 0.3684210526315789,
+        "acuracia_respondidos": 0.3333333333333333,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.25,
+        "f1_macro_7": 0.044444444444444446,
+        "matriz_confusao": [
+          [
+            7,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            22
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "lacuna_conhecimento": 8,
+          "erro_calculo": 13,
+          "abstencao": 36
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "regex": {
+        "acertos": 9,
+        "n": 57,
+        "acuracia": 0.15789473684210525,
+        "respondidos": 28,
+        "cobertura": 0.49122807017543857,
+        "acuracia_respondidos": 0.32142857142857145,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.32142857142857145,
+        "f1_macro_7": 0.06450437317784256,
+        "matriz_confusao": [
+          [
+            8,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            4,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 17,
+          "abstencao": 29,
+          "lacuna_conhecimento": 11
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.03508771929824561,
+          "ic95": [
+            -0.05263157894736842,
+            0.14035087719298245
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "simbolica_estrutural": {
+        "acertos": 8,
+        "n": 57,
+        "acuracia": 0.14035087719298245,
+        "respondidos": 15,
+        "cobertura": 0.2631578947368421,
+        "acuracia_respondidos": 0.5333333333333333,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.2857142857142857,
+        "f1_macro_7": 0.05194805194805195,
+        "matriz_confusao": [
+          [
+            8,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            22
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "lacuna_conhecimento": 3,
+          "erro_calculo": 12,
+          "abstencao": 42
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.017543859649122806,
+          "ic95": [
+            0.0,
+            0.05263157894736842
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "arvore": {
+        "acertos": 13,
+        "n": 57,
+        "acuracia": 0.22807017543859648,
+        "respondidos": 28,
+        "cobertura": 0.49122807017543857,
+        "acuracia_respondidos": 0.4642857142857143,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.4642857142857143,
+        "f1_macro_7": 0.1137218045112782,
+        "matriz_confusao": [
+          [
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 16,
+          "erro_atencao": 11,
+          "abstencao": 29,
+          "erro_transcricao": 1
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.10526315789473684,
+          "ic95": [
+            0.0,
+            0.21052631578947367
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "arvore_balanceada": {
+        "acertos": 5,
+        "n": 57,
+        "acuracia": 0.08771929824561403,
+        "respondidos": 28,
+        "cobertura": 0.49122807017543857,
+        "acuracia_respondidos": 0.17857142857142858,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.17857142857142858,
+        "f1_macro_7": 0.06916806916806917,
+        "matriz_confusao": [
+          [
+            2,
+            0,
+            3,
+            2,
+            2,
+            0,
+            6,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 5,
+          "erro_atencao": 10,
+          "erro_estrategia": 3,
+          "abstencao": 29,
+          "erro_transcricao": 5,
+          "lacuna_conhecimento": 5
+        },
+        "diferenca_regra_v2": {
+          "delta": -0.03508771929824561,
+          "ic95": [
+            -0.14035087719298245,
+            0.07017543859649122
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "majoritaria_mesma_porta": {
+        "acertos": 15,
+        "n": 57,
+        "acuracia": 0.2631578947368421,
+        "respondidos": 28,
+        "cobertura": 0.49122807017543857,
+        "acuracia_respondidos": 0.5357142857142857,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.5357142857142857,
+        "f1_macro_7": 0.07142857142857142,
+        "matriz_confusao": [
+          [
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 28,
+          "abstencao": 29
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.14035087719298245,
+          "ic95": [
+            0.05263157894736842,
+            0.22807017543859648
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "chute_calculo_57": {
+        "acertos": 32,
+        "n": 57,
+        "acuracia": 0.5614035087719298,
+        "respondidos": 57,
+        "cobertura": 1.0,
+        "acuracia_respondidos": 0.5614035087719298,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.5357142857142857,
+        "f1_macro_7": 0.10272873194221509,
+        "matriz_confusao": [
+          [
+            32,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 57
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.43859649122807015,
+          "ic95": [
+            0.3157894736842105,
+            0.5614035087719298
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "qwen_1.5b_cache": {
+        "acertos": 5,
+        "n": 57,
+        "acuracia": 0.08771929824561403,
+        "respondidos": 28,
+        "cobertura": 0.49122807017543857,
+        "acuracia_respondidos": 0.17857142857142858,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.17857142857142858,
+        "f1_macro_7": 0.043650793650793655,
+        "matriz_confusao": [
+          [
+            1,
+            0,
+            0,
+            0,
+            14,
+            0,
+            0,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_transcricao": 24,
+          "abstencao": 29,
+          "erro_calculo": 4
+        },
+        "diferenca_regra_v2": {
+          "delta": -0.03508771929824561,
+          "ic95": [
+            -0.15789473684210525,
+            0.07017543859649122
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "qwen_7b_cache": {
+        "acertos": 13,
+        "n": 57,
+        "acuracia": 0.22807017543859648,
+        "respondidos": 28,
+        "cobertura": 0.49122807017543857,
+        "acuracia_respondidos": 0.4642857142857143,
+        "n_elegiveis": 28,
+        "acuracia_elegiveis": 0.4642857142857143,
+        "f1_macro_7": 0.0663265306122449,
+        "matriz_confusao": [
+          [
+            13,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            6,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 24,
+          "abstencao": 29,
+          "lacuna_conhecimento": 3,
+          "erro_raciocinio": 1
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.10526315789473684,
+          "ic95": [
+            0.0,
+            0.21052631578947367
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      }
+    },
+    "puro": {
+      "regra_v2": {
+        "acertos": 1,
+        "n": 57,
+        "acuracia": 0.017543859649122806,
+        "respondidos": 7,
+        "cobertura": 0.12280701754385964,
+        "acuracia_respondidos": 0.14285714285714285,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.06666666666666667,
+        "f1_macro_7": 0.008163265306122448,
+        "matriz_confusao": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            31
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "abstencao": 50,
+          "erro_calculo": 3,
+          "lacuna_conhecimento": 4
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "regex": {
+        "acertos": 2,
+        "n": 57,
+        "acuracia": 0.03508771929824561,
+        "respondidos": 15,
+        "cobertura": 0.2631578947368421,
+        "acuracia_respondidos": 0.13333333333333333,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.13333333333333333,
+        "f1_macro_7": 0.014652014652014652,
+        "matriz_confusao": [
+          [
+            2,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            25
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            4,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "abstencao": 42,
+          "erro_calculo": 7,
+          "lacuna_conhecimento": 8
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.017543859649122806,
+          "ic95": [
+            -0.03508771929824561,
+            0.0706140350877169
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "simbolica_estrutural": {
+        "acertos": 1,
+        "n": 57,
+        "acuracia": 0.017543859649122806,
+        "respondidos": 3,
+        "cobertura": 0.05263157894736842,
+        "acuracia_respondidos": 0.3333333333333333,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.06666666666666667,
+        "f1_macro_7": 0.008163265306122448,
+        "matriz_confusao": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            31
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "abstencao": 54,
+          "erro_calculo": 3
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.0,
+          "ic95": [
+            0.0,
+            0.0
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "arvore": {
+        "acertos": 7,
+        "n": 57,
+        "acuracia": 0.12280701754385964,
+        "respondidos": 15,
+        "cobertura": 0.2631578947368421,
+        "acuracia_respondidos": 0.4666666666666667,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.4666666666666667,
+        "f1_macro_7": 0.08978328173374613,
+        "matriz_confusao": [
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            25
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "abstencao": 42,
+          "erro_atencao": 9,
+          "erro_calculo": 6
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.10526315789473684,
+          "ic95": [
+            0.03508771929824561,
+            0.19298245614035087
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "arvore_balanceada": {
+        "acertos": 4,
+        "n": 57,
+        "acuracia": 0.07017543859649122,
+        "respondidos": 15,
+        "cobertura": 0.2631578947368421,
+        "acuracia_respondidos": 0.26666666666666666,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.26666666666666666,
+        "f1_macro_7": 0.055555555555555546,
+        "matriz_confusao": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            25
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "abstencao": 42,
+          "erro_atencao": 10,
+          "erro_transcricao": 1,
+          "erro_calculo": 4
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.05263157894736842,
+          "ic95": [
+            -0.017543859649122806,
+            0.12280701754385964
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "majoritaria_mesma_porta": {
+        "acertos": 5,
+        "n": 57,
+        "acuracia": 0.08771929824561403,
+        "respondidos": 15,
+        "cobertura": 0.2631578947368421,
+        "acuracia_respondidos": 0.3333333333333333,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.3333333333333333,
+        "f1_macro_7": 0.06808688387635756,
+        "matriz_confusao": [
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            25
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "abstencao": 42,
+          "erro_calculo": 4,
+          "erro_atencao": 11
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.07017543859649122,
+          "ic95": [
+            -0.017543859649122806,
+            0.15789473684210525
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      },
+      "chute_calculo_57": {
+        "acertos": 32,
+        "n": 57,
+        "acuracia": 0.5614035087719298,
+        "respondidos": 57,
+        "cobertura": 1.0,
+        "acuracia_respondidos": 0.5614035087719298,
+        "n_elegiveis": 15,
+        "acuracia_elegiveis": 0.4666666666666667,
+        "f1_macro_7": 0.10272873194221509,
+        "matriz_confusao": [
+          [
+            32,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 57
+        },
+        "diferenca_regra_v2": {
+          "delta": 0.543859649122807,
+          "ic95": [
+            0.42105263157894735,
+            0.6842105263157895
+          ],
+          "reamostras": 2000,
+          "unidade": "grupo de enunciado"
+        }
+      }
+    }
+  },
+  "suporte_gt": {
+    "erro_calculo": 32,
+    "erro_transcricao": 8,
+    "erro_atencao": 8,
+    "lacuna_conhecimento": 5,
+    "erro_estrategia": 3,
+    "erro_raciocinio": 1
+  },
+  "pacotes": {
+    "scikit-learn": "1.9.1",
+    "sympy": "1.14.0",
+    "numpy": "2.5.3"
+  },
+  "tempo_s": 1.5062424999996438,
+  "fontes_sha256": {
+    "dados/escopo_1grau.jsonl": "cb2e81b3b1d144d9301ef1eb020b0b8beae6c4f1d9b79cc48d179938bc9cfd90",
+    "resultados_v2/OCR_qwen25vl_3b.jsonl": "e7ee2663ad204f3148d4860e1c18dae05a2ad6e672abdf211727a8962a330145",
+    "resultados_v2/V2_A1_regra.jsonl": "87d8d8ec813836c8f25c49638621e8d36c4541691107f04b691ee43d75c5ac27",
+    "resultados_v2/V2_A2_atlas_qwen25_1.5b.jsonl": "7e729abfe04526c3eb7f5800e6e498c73a4fe25bfd2f3f28ab7d8cc549ee92c6",
+    "resultados_v2/V2_A4_atlas_qwen25_7b.jsonl": "a57353751d3c70279acb6e32fbdca8537a416906db08232505c4764e93dfe6f7"
+  },
+  "codigo_sha256": {
+    "avaliar.py": "4eae388041b5c5945d955aeca8a8a4a1186e161259f3d855057fe266ef4346cf",
+    "preparar.py": "00de4709f85fe379de4e07bc9aa9e866dd078306fe0cd758682827b94ee2c77d",
+    "test_metodos.py": "4232e63c7f2084cba10a3683e630994a24c489c741719f09c8d09a0321672410",
+    "metodos.py": "d70474c356876fb3eb2e5f0bfe0a1bc2c77b599931b98d03dc21171245efdd91"
+  },
+  "semente": 20261207
+}

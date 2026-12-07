@@ -1,0 +1,10 @@
+|--- antes_parenteses <= 0.50
+|   |--- depois_numeros <= 4.00
+|   |   |--- depois_coef_sinal <= 0.00
+|   |   |   |--- class: erro_atencao
+|   |   |--- depois_coef_sinal >  0.00
+|   |   |   |--- class: erro_calculo
+|   |--- depois_numeros >  4.00
+|   |   |--- class: erro_atencao
+|--- antes_parenteses >  0.50
+|   |--- class: erro_calculo

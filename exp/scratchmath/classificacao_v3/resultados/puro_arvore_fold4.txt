@@ -1,0 +1,7 @@
+|--- depois_numeros <= 4.50
+|   |--- antes_tamanho <= 14.50
+|   |   |--- class: erro_atencao
+|   |--- antes_tamanho >  14.50
+|   |   |--- class: erro_calculo
+|--- depois_numeros >  4.50
+|   |--- class: erro_atencao
