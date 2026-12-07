@@ -1,0 +1,4 @@
+# Ambiente existente usado para executar o experimento em 07/12/2026.
+numpy==2.5.3
+scikit-learn==1.9.1
+sympy==1.14.0
