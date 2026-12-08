@@ -1,0 +1,22 @@
+{
+  "page_status": 200,
+  "title": "Math Trace",
+  "health": {
+    "ok": true,
+    "mode": "local-prototype",
+    "online": true,
+    "models": [
+      "qwen2.5vl:3b",
+      "gemma3:1b",
+      "qwen2.5:1.5b",
+      "qwen2.5:0.5b",
+      "smollm2:135m"
+    ],
+    "vision_model": "qwen2.5vl:3b",
+    "hint_model": "qwen2.5:1.5b",
+    "vision_ready": true,
+    "hint_ready": true
+  },
+  "example_source": "scratchmath",
+  "example_id": "a0916973ce57681ca8bddd2cae12d15d"
+}

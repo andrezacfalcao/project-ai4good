@@ -1,0 +1,24 @@
+/Users/andrezafalcao/Documents/project-ia-av/project-ai4good/plataforma/.venv/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_bloqueia_resposta_modelo_e_declara_apoio (test_fluxo.FluxoTest.test_bloqueia_resposta_modelo_e_declara_apoio) ... ok
+test_bloqueia_resposta_um_por_extenso (test_fluxo.FluxoTest.test_bloqueia_resposta_um_por_extenso) ... ok
+test_denominador_com_incognita_nao_perde_restricao_de_dominio (test_fluxo.FluxoTest.test_denominador_com_incognita_nao_perde_restricao_de_dominio) ... ok
+test_equacao_inicial_invalida_tem_status_de_revisao (test_fluxo.FluxoTest.test_equacao_inicial_invalida_tem_status_de_revisao) ... ok
+test_exemplo_real_preserva_entradas_do_experimento_sem_gabarito (test_fluxo.FluxoTest.test_exemplo_real_preserva_entradas_do_experimento_sem_gabarito) ... ok
+test_fluxo_scratchmath_localiza_transicao_e_aceita_revisao (test_fluxo.FluxoTest.test_fluxo_scratchmath_localiza_transicao_e_aceita_revisao) ... ok
+test_limita_tres_pistas_por_tentativa (test_fluxo.FluxoTest.test_limita_tres_pistas_por_tentativa) ... ok
+test_localiza_passagem_e_nao_envia_gabarito (test_fluxo.FluxoTest.test_localiza_passagem_e_nao_envia_gabarito) ... ok
+test_nao_contribui_sem_consentimento (test_fluxo.FluxoTest.test_nao_contribui_sem_consentimento) ... ok
+test_nao_da_pista_matematica_para_leitura_invalida (test_fluxo.FluxoTest.test_nao_da_pista_matematica_para_leitura_invalida) ... ok
+test_persistencia_e_exclusao (test_fluxo.FluxoTest.test_persistencia_e_exclusao) ... ok
+test_pista_real_no_contrato_e_historico (test_fluxo.FluxoTest.test_pista_real_no_contrato_e_historico) ... ok
+test_primeira_linha_sem_solucao_unica_pode_ser_corrigida (test_fluxo.FluxoTest.test_primeira_linha_sem_solucao_unica_pode_ser_corrigida) ... ok
+test_tentativa_corrigida_conclui (test_fluxo.FluxoTest.test_tentativa_corrigida_conclui) ... ok
+test_transcricao_preserva_o_erro_do_aluno (test_fluxo.FluxoTest.test_transcricao_preserva_o_erro_do_aluno) ... ok
+test_trocar_equacao_original_nao_conta_como_resolvido (test_fluxo.FluxoTest.test_trocar_equacao_original_nao_conta_como_resolvido) ... ok
+test_upload_nao_e_imagem_rejeitado (test_fluxo.FluxoTest.test_upload_nao_e_imagem_rejeitado) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.247s
+
+OK

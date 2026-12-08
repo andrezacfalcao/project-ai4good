@@ -1,0 +1,32 @@
+{
+  "question_id": "a0916973ce57681ca8bddd2cae12d15d",
+  "idx": 0,
+  "dataset": "songdj/ScratchMath",
+  "subset": "middle",
+  "split": "train",
+  "dataset_url": "https://huggingface.co/datasets/songdj/ScratchMath",
+  "license": "CC-BY-NC-SA-4.0",
+  "image_sha256": "c6214b61f690e1ce7f7fa5b2386d811a1575a130d20fd233b269c89c861f438b",
+  "image": "/scratchmath/000_a0916973ce57681ca8bddd2cae12d15d.jpg",
+  "source": "scratchmath",
+  "model": "qwen2.5vl:3b",
+  "ocr_lines": [
+    "4x - 60 + 3x = 6x - 63 + 7x",
+    "-6x = -3"
+  ],
+  "lines": [
+    "4x - 3(20 - x) = 6x - 7(9 - x)",
+    "4x - 60 + 3x = 6x - 63 + 7x",
+    "-6x = -3",
+    "x = -\\frac{1}{2}"
+  ],
+  "line_sources": [
+    "Enunciado",
+    "Transcrição Qwen",
+    "Transcrição Qwen",
+    "Resposta do aluno"
+  ],
+  "experiment": "exp/scratchmath/resultados_v2/OCR_qwen25vl_3b.jsonl",
+  "experiment_sha256": "e7ee2663ad204f3148d4860e1c18dae05a2ad6e672abdf211727a8962a330145",
+  "description": "Amostra real 000 do ScratchMath. Leitura registrada no Ciclo 2, com enunciado e resposta do aluno acrescentados, como na avaliação ancorada. Confira as linhas antes de seguir."
+}

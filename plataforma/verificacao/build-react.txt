@@ -1,0 +1,13 @@
+
+> math-trace@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 1580 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.58 kB │ gzip:  0.37 kB
+dist/assets/index-BDfm1yc0.css   32.67 kB │ gzip:  8.32 kB
+dist/assets/index-7fo1aaNU.js   255.82 kB │ gzip: 79.64 kB
+✓ built in 1.11s

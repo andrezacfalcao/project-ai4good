@@ -10,6 +10,8 @@ tudo interativamente.
 
 ## Artefatos da disciplina
 
+- [Math Trace · plataforma web](plataforma/README.md) — protótipo React com leitura,
+  conferência, pistas, novas tentativas e mapa agregado; exemplo real do ScratchMath.
 - [tec · tecnologia base demonstrável](tec/README.md) — código, folha da atividade,
   entradas, resultados e experimentos do Atlas do Erro, reunidos em `tec/`.
 - [flx · fluxograma e arquitetura](flx/README.md) — o caminho completo do Atlas do

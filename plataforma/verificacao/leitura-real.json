@@ -1,0 +1,14 @@
+{
+  "sample": "000_a0916973ce57681ca8bddd2cae12d15d.jpg",
+  "seconds": 63.28,
+  "status_code": 200,
+  "response": {
+    "lines": [
+      "4x - 60 + 3x = 6x - 63 + 7x",
+      "4x + 3x - 6x - 7x = -63 + 60",
+      "-5/2 x = 3 / -6 - 6x = -3"
+    ],
+    "source": "ai",
+    "description": "Confira cada linha: a leitura pode conter erros."
+  }
+}

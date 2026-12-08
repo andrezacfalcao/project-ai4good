@@ -1,0 +1,7 @@
+{
+  "model": "qwen2.5:1.5b",
+  "seconds": 4.5,
+  "raw": "O que mudou na passagem de linha 4 para a 5? Como isso afetou o valor da incógnita?",
+  "accepted": false,
+  "note": "Diagnóstico da geração local, sem gabarito no contexto. Não é avaliação pedagógica."
+}
