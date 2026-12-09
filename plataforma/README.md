@@ -8,6 +8,8 @@ pela autora, azul-marinho `#182048`, roxo `#7858d8` e lavanda.
 Esta pasta contém a plataforma. Os artefatos e resultados anteriores permanecem
 em suas próprias pastas; os documentos históricos ainda podem usar Atlas do Erro.
 
+**Documentação técnica:** [arquitetura, componentes, modelos, API, dados e limites](ARQUITETURA.md).
+
 ## Executar
 
 Requer Python 3.11+, Node 20.19+ ou 22.12+ e Ollama instalado e em execução.
