@@ -1,0 +1,22 @@
+{
+  "n": 57,
+  "elegiveis_v3": 28,
+  "fontes_sha256": {
+    "exp/scratchmath/dados/escopo_1grau.jsonl": "cb2e81b3b1d144d9301ef1eb020b0b8beae6c4f1d9b79cc48d179938bc9cfd90",
+    "exp/scratchmath/dados/middle_pt.jsonl": "65ffa90dfcaf6aa58ebca32bfc14b6f1e019bfbc394e5361245b963a63b26078",
+    "exp/scratchmath/resultados_v2/OCR_qwen25vl_3b.jsonl": "e7ee2663ad204f3148d4860e1c18dae05a2ad6e672abdf211727a8962a330145",
+    "exp/scratchmath/classificacao_v3/particoes.json": "4e6e0157d666b9c6545c9567a03e38ef285964be88bbe75133b26a59731a0ba9",
+    "exp/scratchmath/categorias.py": "6feb89443d14db706a2cd5b2f96585890b64df3a8a2507e2cba9e2fbbd16f3e7",
+    "plataforma/backend/pistas.py": "d6037530dd783aa02b04b23fb0b9ab6c5b6fefe8e2c0ff2b5c366306e05375d2",
+    "exp/scratchmath/slms_v4/PROTOCOLO.md": "90b0e481553245f49a6b94fc9f05753e642aa7a0972f3b0de27bb077319be58e",
+    "exp/scratchmath/slms_v4/experimento.py": "9551502700246f57a7fa8fccc984981f932ba3336704595a2c9809931cfdae71",
+    "exp/scratchmath/slms_v4/avaliar.py": "ad013ab94ae8a23c14e720cf73037b2867ba7a3527fe799086af580abce05a29",
+    "exp/scratchmath/slms_v4/requirements.txt": "a2e2375d553684468af11c52323564976346065241929a782e89b757445f7abb",
+    "exp/scratchmath/slms_v4/requirements-lock.txt": "aaee2fbe68376d4c0b69804a1558d57e647c8eee8cddf956a6b06d75be1d23b3",
+    "exp/scratchmath/slms_v4/entradas/casos.jsonl": "a1bb17dd758b843dda14f352a057e2ea51415fb9e32812ddab28b4140f7a6ee0",
+    "exp/scratchmath/slms_v4/entradas/config.json": "29580ce86303d52fa8632820c6a3f1a89dab89bede0fe857930c7074f519c9de",
+    "exp/scratchmath/slms_v4/entradas/filtro_pistas.py": "2504da90faa946f7e2185e2d2b73cfe68e0a13796c7db3560dd2bea7e0211cca",
+    "exp/scratchmath/slms_v4/entradas/rotulos.jsonl": "194043bd5b57dc252fa0dba0f7204f4a9a731d4841313a555c6a88b10ce23f5f"
+  },
+  "run_id": "4ccf178027570307dba4b52a26e9ae194b358a8e051ef9dfe1836c7979ab4ccd"
+}
