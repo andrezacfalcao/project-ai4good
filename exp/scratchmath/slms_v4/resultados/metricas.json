@@ -1,0 +1,1341 @@
+{
+  "run_id": "4ccf178027570307dba4b52a26e9ae194b358a8e051ef9dfe1836c7979ab4ccd",
+  "modelos": {
+    "qwen2.5:1.5b": {
+      "classificacao": {
+        "n": 57,
+        "acertos": 24,
+        "acuracia": 0.42105263157894735,
+        "respondidos": 57,
+        "cobertura": 1.0,
+        "f1_macro_7": 0.15220403951054107,
+        "f1_macro_classes_presentes": 0.17757137942896456,
+        "por_classe": {
+          "erro_calculo": {
+            "suporte": 32,
+            "precisao": 0.5555555555555556,
+            "recall": 0.625,
+            "f1": 0.5882352941176471
+          },
+          "erro_compreensao": {
+            "suporte": 0,
+            "precisao": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "lacuna_conhecimento": {
+            "suporte": 5,
+            "precisao": 0.2,
+            "recall": 0.4,
+            "f1": 0.26666666666666666
+          },
+          "erro_estrategia": {
+            "suporte": 3,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_transcricao": {
+            "suporte": 8,
+            "precisao": 0.18181818181818182,
+            "recall": 0.25,
+            "f1": 0.21052631578947367
+          },
+          "erro_raciocinio": {
+            "suporte": 1,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_atencao": {
+            "suporte": 8,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "rotulos_matriz": [
+          "erro_calculo",
+          "erro_compreensao",
+          "lacuna_conhecimento",
+          "erro_estrategia",
+          "erro_transcricao",
+          "erro_raciocinio",
+          "erro_atencao",
+          "sem_resposta"
+        ],
+        "matriz_confusao": [
+          [
+            20,
+            0,
+            5,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 36,
+          "erro_transcricao": 11,
+          "lacuna_conhecimento": 10
+        },
+        "subconjunto_28": {
+          "n": 28,
+          "acertos": 13,
+          "acuracia": 0.4642857142857143,
+          "respondidos": 28,
+          "cobertura": 1.0,
+          "f1_macro_7": 0.13741496598639455,
+          "f1_macro_classes_presentes": 0.19238095238095237,
+          "por_classe": {
+            "erro_calculo": {
+              "suporte": 15,
+              "precisao": 0.55,
+              "recall": 0.7333333333333333,
+              "f1": 0.6285714285714286
+            },
+            "erro_compreensao": {
+              "suporte": 0,
+              "precisao": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "lacuna_conhecimento": {
+              "suporte": 1,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_estrategia": {
+              "suporte": 1,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_transcricao": {
+              "suporte": 4,
+              "precisao": 0.25,
+              "recall": 0.5,
+              "f1": 0.3333333333333333
+            },
+            "erro_raciocinio": {
+              "suporte": 0,
+              "precisao": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "erro_atencao": {
+              "suporte": 7,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "rotulos_matriz": [
+            "erro_calculo",
+            "erro_compreensao",
+            "lacuna_conhecimento",
+            "erro_estrategia",
+            "erro_transcricao",
+            "erro_raciocinio",
+            "erro_atencao",
+            "sem_resposta"
+          ],
+          "matriz_confusao": [
+            [
+              11,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "distribuicao_prevista": {
+            "erro_calculo": 20,
+            "erro_transcricao": 8
+          }
+        },
+        "incertos": 6,
+        "tempo": {
+          "media_s": 5.500870750016347,
+          "mediana_s": 4.883428874993115,
+          "p95_s": 8.958006642197141,
+          "carga_media_s": 0.229432,
+          "geracao_media_s": 4.487150438578947,
+          "tokens_s": 18.118012027201328,
+          "tokens_prompt_max": 981,
+          "telemetria_carga_ausente": 0,
+          "ollama_size_max_bytes": 1111259872,
+          "ollama_size_vram_max_bytes": 1111259872,
+          "falhas_memoria": 0
+        },
+        "json_valido": 57
+      },
+      "pistas": {
+        "n": 57,
+        "json_valido": 57,
+        "passam_filtro": 0,
+        "pergunta_ate_40_palavras": 0,
+        "tempo": {
+          "media_s": 2.772923314298009,
+          "mediana_s": 2.6633215000038035,
+          "p95_s": 4.261839958402561,
+          "carga_media_s": 0.21349460749122806,
+          "geracao_media_s": 1.7988343332982457,
+          "tokens_s": 17.672263140498917,
+          "tokens_prompt_max": 749,
+          "telemetria_carga_ausente": 0,
+          "ollama_size_max_bytes": 1111259872,
+          "ollama_size_vram_max_bytes": 1111259872,
+          "falhas_memoria": 0
+        },
+        "qualidade_pedagogica": "Revisão pendente; não inferir do filtro"
+      }
+    },
+    "phi4-mini:3.8b": {
+      "classificacao": {
+        "n": 57,
+        "acertos": 24,
+        "acuracia": 0.42105263157894735,
+        "respondidos": 57,
+        "cobertura": 1.0,
+        "f1_macro_7": 0.1389045736871824,
+        "f1_macro_classes_presentes": 0.16205533596837945,
+        "por_classe": {
+          "erro_calculo": {
+            "suporte": 32,
+            "precisao": 0.5675675675675675,
+            "recall": 0.65625,
+            "f1": 0.6086956521739131
+          },
+          "erro_compreensao": {
+            "suporte": 0,
+            "precisao": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "lacuna_conhecimento": {
+            "suporte": 5,
+            "precisao": 0.16666666666666666,
+            "recall": 0.2,
+            "f1": 0.18181818181818182
+          },
+          "erro_estrategia": {
+            "suporte": 3,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_transcricao": {
+            "suporte": 8,
+            "precisao": 0.14285714285714285,
+            "recall": 0.25,
+            "f1": 0.18181818181818182
+          },
+          "erro_raciocinio": {
+            "suporte": 1,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_atencao": {
+            "suporte": 8,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "rotulos_matriz": [
+          "erro_calculo",
+          "erro_compreensao",
+          "lacuna_conhecimento",
+          "erro_estrategia",
+          "erro_transcricao",
+          "erro_raciocinio",
+          "erro_atencao",
+          "sem_resposta"
+        ],
+        "matriz_confusao": [
+          [
+            21,
+            0,
+            4,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_calculo": 37,
+          "erro_transcricao": 14,
+          "lacuna_conhecimento": 6
+        },
+        "subconjunto_28": {
+          "n": 28,
+          "acertos": 12,
+          "acuracia": 0.42857142857142855,
+          "respondidos": 28,
+          "cobertura": 1.0,
+          "f1_macro_7": 0.11576994434137292,
+          "f1_macro_classes_presentes": 0.16207792207792207,
+          "por_classe": {
+            "erro_calculo": {
+              "suporte": 15,
+              "precisao": 0.55,
+              "recall": 0.7333333333333333,
+              "f1": 0.6285714285714286
+            },
+            "erro_compreensao": {
+              "suporte": 0,
+              "precisao": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "lacuna_conhecimento": {
+              "suporte": 1,
+              "precisao": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_estrategia": {
+              "suporte": 1,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_transcricao": {
+              "suporte": 4,
+              "precisao": 0.14285714285714285,
+              "recall": 0.25,
+              "f1": 0.18181818181818182
+            },
+            "erro_raciocinio": {
+              "suporte": 0,
+              "precisao": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "erro_atencao": {
+              "suporte": 7,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "rotulos_matriz": [
+            "erro_calculo",
+            "erro_compreensao",
+            "lacuna_conhecimento",
+            "erro_estrategia",
+            "erro_transcricao",
+            "erro_raciocinio",
+            "erro_atencao",
+            "sem_resposta"
+          ],
+          "matriz_confusao": [
+            [
+              11,
+              0,
+              1,
+              0,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "distribuicao_prevista": {
+            "erro_calculo": 20,
+            "erro_transcricao": 7,
+            "lacuna_conhecimento": 1
+          }
+        },
+        "incertos": 10,
+        "tempo": {
+          "media_s": 11.8280771542292,
+          "mediana_s": 9.780417665999266,
+          "p95_s": 19.30238924979056,
+          "carga_media_s": 1.444408173245614,
+          "geracao_media_s": 7.755055438578947,
+          "tokens_s": 5.791355207898321,
+          "tokens_prompt_max": 885,
+          "telemetria_carga_ausente": 0,
+          "ollama_size_max_bytes": 2842333019,
+          "ollama_size_vram_max_bytes": 2842333019,
+          "falhas_memoria": 0
+        },
+        "json_valido": 57
+      },
+      "pistas": {
+        "n": 57,
+        "json_valido": 57,
+        "passam_filtro": 22,
+        "pergunta_ate_40_palavras": 37,
+        "tempo": {
+          "media_s": 6.2644032382800985,
+          "mediana_s": 6.228534624999156,
+          "p95_s": 9.239069316591484,
+          "carga_media_s": 0.3164557170877193,
+          "geracao_media_s": 3.902883350859649,
+          "tokens_s": 7.291055815083339,
+          "tokens_prompt_max": 687,
+          "telemetria_carga_ausente": 0,
+          "ollama_size_max_bytes": 2842333019,
+          "ollama_size_vram_max_bytes": 2842333019,
+          "falhas_memoria": 0
+        },
+        "qualidade_pedagogica": "Revisão pendente; não inferir do filtro"
+      }
+    },
+    "gemma3:4b": {
+      "classificacao": {
+        "n": 57,
+        "acertos": 2,
+        "acuracia": 0.03508771929824561,
+        "respondidos": 57,
+        "cobertura": 1.0,
+        "f1_macro_7": 0.014482388700160914,
+        "f1_macro_classes_presentes": 0.016896120150187734,
+        "por_classe": {
+          "erro_calculo": {
+            "suporte": 32,
+            "precisao": 0.5,
+            "recall": 0.03125,
+            "f1": 0.058823529411764705
+          },
+          "erro_compreensao": {
+            "suporte": 0,
+            "precisao": 0.0,
+            "recall": 0,
+            "f1": 0.0
+          },
+          "lacuna_conhecimento": {
+            "suporte": 5,
+            "precisao": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_estrategia": {
+            "suporte": 3,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_transcricao": {
+            "suporte": 8,
+            "precisao": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "erro_raciocinio": {
+            "suporte": 1,
+            "precisao": 0.021739130434782608,
+            "recall": 1.0,
+            "f1": 0.0425531914893617
+          },
+          "erro_atencao": {
+            "suporte": 8,
+            "precisao": 0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "rotulos_matriz": [
+          "erro_calculo",
+          "erro_compreensao",
+          "lacuna_conhecimento",
+          "erro_estrategia",
+          "erro_transcricao",
+          "erro_raciocinio",
+          "erro_atencao",
+          "sem_resposta"
+        ],
+        "matriz_confusao": [
+          [
+            1,
+            2,
+            1,
+            0,
+            1,
+            27,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "distribuicao_prevista": {
+          "erro_raciocinio": 46,
+          "erro_calculo": 2,
+          "erro_compreensao": 6,
+          "erro_transcricao": 2,
+          "lacuna_conhecimento": 1
+        },
+        "subconjunto_28": {
+          "n": 28,
+          "acertos": 1,
+          "acuracia": 0.03571428571428571,
+          "respondidos": 28,
+          "cobertura": 1.0,
+          "f1_macro_7": 0.01680672268907563,
+          "f1_macro_classes_presentes": 0.023529411764705882,
+          "por_classe": {
+            "erro_calculo": {
+              "suporte": 15,
+              "precisao": 0.5,
+              "recall": 0.06666666666666667,
+              "f1": 0.11764705882352941
+            },
+            "erro_compreensao": {
+              "suporte": 0,
+              "precisao": 0.0,
+              "recall": 0,
+              "f1": 0.0
+            },
+            "lacuna_conhecimento": {
+              "suporte": 1,
+              "precisao": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_estrategia": {
+              "suporte": 1,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_transcricao": {
+              "suporte": 4,
+              "precisao": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "erro_raciocinio": {
+              "suporte": 0,
+              "precisao": 0.0,
+              "recall": 0,
+              "f1": 0.0
+            },
+            "erro_atencao": {
+              "suporte": 7,
+              "precisao": 0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "rotulos_matriz": [
+            "erro_calculo",
+            "erro_compreensao",
+            "lacuna_conhecimento",
+            "erro_estrategia",
+            "erro_transcricao",
+            "erro_raciocinio",
+            "erro_atencao",
+            "sem_resposta"
+          ],
+          "matriz_confusao": [
+            [
+              1,
+              0,
+              1,
+              0,
+              1,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "distribuicao_prevista": {
+            "erro_raciocinio": 21,
+            "erro_calculo": 2,
+            "erro_compreensao": 2,
+            "erro_transcricao": 2,
+            "lacuna_conhecimento": 1
+          }
+        },
+        "incertos": 4,
+        "tempo": {
+          "media_s": 17.540704377965948,
+          "mediana_s": 16.659117834002245,
+          "p95_s": 23.932793466796284,
+          "carga_media_s": 0.6688790138421052,
+          "geracao_media_s": 10.609594807017544,
+          "tokens_s": 6.611030124430369,
+          "tokens_prompt_max": 909,
+          "telemetria_carga_ausente": 0,
+          "ollama_size_max_bytes": 2791225424,
+          "ollama_size_vram_max_bytes": 2791225424,
+          "falhas_memoria": 0
+        },
+        "json_valido": 57
+      },
+      "pistas": {
+        "n": 57,
+        "json_valido": 57,
+        "passam_filtro": 12,
+        "pergunta_ate_40_palavras": 21,
+        "tempo": {
+          "media_s": 10.776773934298513,
+          "mediana_s": 11.074700750003103,
+          "p95_s": 14.434673775197007,
+          "carga_media_s": 0.5535084934385965,
+          "geracao_media_s": 4.677655596473684,
+          "tokens_s": 6.338457844003938,
+          "tokens_prompt_max": 701,
+          "telemetria_carga_ausente": 0,
+          "ollama_size_max_bytes": 2791225424,
+          "ollama_size_vram_max_bytes": 2791225424,
+          "falhas_memoria": 0
+        },
+        "qualidade_pedagogica": "Revisão pendente; não inferir do filtro"
+      }
+    }
+  },
+  "baselines": {
+    "sempre_calculo": {
+      "n": 57,
+      "acertos": 32,
+      "acuracia": 0.5614035087719298,
+      "respondidos": 57,
+      "cobertura": 1.0,
+      "f1_macro_7": 0.10272873194221509,
+      "f1_macro_classes_presentes": 0.1198501872659176,
+      "por_classe": {
+        "erro_calculo": {
+          "suporte": 32,
+          "precisao": 0.5614035087719298,
+          "recall": 1.0,
+          "f1": 0.7191011235955056
+        },
+        "erro_compreensao": {
+          "suporte": 0,
+          "precisao": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "lacuna_conhecimento": {
+          "suporte": 5,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_estrategia": {
+          "suporte": 3,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_transcricao": {
+          "suporte": 8,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_raciocinio": {
+          "suporte": 1,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_atencao": {
+          "suporte": 8,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "rotulos_matriz": [
+        "erro_calculo",
+        "erro_compreensao",
+        "lacuna_conhecimento",
+        "erro_estrategia",
+        "erro_transcricao",
+        "erro_raciocinio",
+        "erro_atencao",
+        "sem_resposta"
+      ],
+      "matriz_confusao": [
+        [
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "distribuicao_prevista": {
+        "erro_calculo": 57
+      }
+    },
+    "maioria_outros_folds": {
+      "n": 57,
+      "acertos": 32,
+      "acuracia": 0.5614035087719298,
+      "respondidos": 57,
+      "cobertura": 1.0,
+      "f1_macro_7": 0.10272873194221509,
+      "f1_macro_classes_presentes": 0.1198501872659176,
+      "por_classe": {
+        "erro_calculo": {
+          "suporte": 32,
+          "precisao": 0.5614035087719298,
+          "recall": 1.0,
+          "f1": 0.7191011235955056
+        },
+        "erro_compreensao": {
+          "suporte": 0,
+          "precisao": 0,
+          "recall": 0,
+          "f1": 0
+        },
+        "lacuna_conhecimento": {
+          "suporte": 5,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_estrategia": {
+          "suporte": 3,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_transcricao": {
+          "suporte": 8,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_raciocinio": {
+          "suporte": 1,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "erro_atencao": {
+          "suporte": 8,
+          "precisao": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "rotulos_matriz": [
+        "erro_calculo",
+        "erro_compreensao",
+        "lacuna_conhecimento",
+        "erro_estrategia",
+        "erro_transcricao",
+        "erro_raciocinio",
+        "erro_atencao",
+        "sem_resposta"
+      ],
+      "matriz_confusao": [
+        [
+          32,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "distribuicao_prevista": {
+        "erro_calculo": 57
+      }
+    }
+  },
+  "diferencas_vs_qwen": {
+    "phi4-mini:3.8b": {
+      "delta": 0,
+      "ic95": [
+        -0.15789473684210525,
+        0.15789473684210525
+      ],
+      "ganhos": 10,
+      "perdas": 10,
+      "reamostras": 2000,
+      "unidade": "grupo de enunciado"
+    },
+    "gemma3:4b": {
+      "delta": -0.38596491228070173,
+      "ic95": [
+        -0.5263157894736842,
+        -0.22807017543859648
+      ],
+      "ganhos": 2,
+      "perdas": 24,
+      "reamostras": 2000,
+      "unidade": "grupo de enunciado"
+    }
+  }
+}

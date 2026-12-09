@@ -1,0 +1,38 @@
+{
+  "run_id": "4ccf178027570307dba4b52a26e9ae194b358a8e051ef9dfe1836c7979ab4ccd",
+  "n_amostras": 57,
+  "tarefas": {
+    "classificacao/qwen2.5:1.5b": {
+      "n": 57,
+      "validos": 57,
+      "falhas_http": 0
+    },
+    "pista/qwen2.5:1.5b": {
+      "n": 57,
+      "validos": 57,
+      "falhas_http": 0
+    },
+    "classificacao/phi4-mini:3.8b": {
+      "n": 57,
+      "validos": 57,
+      "falhas_http": 0
+    },
+    "pista/phi4-mini:3.8b": {
+      "n": 57,
+      "validos": 57,
+      "falhas_http": 0
+    },
+    "classificacao/gemma3:4b": {
+      "n": 57,
+      "validos": 57,
+      "falhas_http": 0
+    },
+    "pista/gemma3:4b": {
+      "n": 57,
+      "validos": 57,
+      "falhas_http": 0
+    }
+  },
+  "total_chamadas": 342,
+  "integridade": "57 casos e pedidos reconstruídos por modelo/tarefa; hashes conferidos; apenas campos permitidos enviados"
+}

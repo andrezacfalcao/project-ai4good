@@ -12,6 +12,15 @@ compara regex, reconstrução simbólica e árvores pequenas nas mesmas transcri
 com predições fora do treino. A classificação é apenas uma etapa do fluxo web de
 tentativas e pistas da IA; o ensaio não mede qualidade das pistas.
 
+**Comparação adicional de 08/12/2026:** [SLMs V4 da Math Trace](slms_v4/README.md)
+executa Qwen2.5 1.5B, Phi-4-mini 3.8B e Gemma 3 4B nas mesmas 57 amostras, com
+entradas congeladas e sem gabarito na inferência. Inclui classificação nas sete
+categorias e geração de pistas avaliadas por critérios técnicos separados.
+Foi executada em Apple M3; os dois ciclos históricos acima usaram outro ambiente.
+Na inspeção V4, verificou-se que o recorte histórico `escopo_1grau.jsonl` contém
+questões fora do primeiro grau. As 57 amostras foram preservadas para comparação;
+o nome do arquivo não comprova que o conjunto seja um recorte linear limpo.
+
 | Arquivo | Função |
 |:---|:---|
 | [`categorias.py`](categorias.py) | Taxonomia oficial das 7 categorias do ScratchMath (chinês, inglês, português) e mapeamento determinístico da Regra |

@@ -1,0 +1,13 @@
+test_cache_exige_manifesto_e_chave_unica (test_experimento.Contratos.test_cache_exige_manifesto_e_chave_unica) ... ok
+test_contexto_nao_recebe_gabarito_mesmo_em_campos_derivados (test_experimento.Contratos.test_contexto_nao_recebe_gabarito_mesmo_em_campos_derivados) ... ok
+test_diferenca_pareada_usa_os_mesmos_casos (test_experimento.Contratos.test_diferenca_pareada_usa_os_mesmos_casos) ... ok
+test_metrica_inclui_falha_e_classe_ausente (test_experimento.Contratos.test_metrica_inclui_falha_e_classe_ausente) ... ok
+test_regenerar_formulario_preserva_revisao_existente (test_experimento.Contratos.test_regenerar_formulario_preserva_revisao_existente) ... ok
+test_saida_invalida_nao_e_reparada_ou_contada_como_categoria (test_experimento.Contratos.test_saida_invalida_nao_e_reparada_ou_contada_como_categoria) ... ok
+test_telemetria_malformada_nao_descarta_inferencia (test_experimento.Contratos.test_telemetria_malformada_nao_descarta_inferencia) ... ok
+test_tempos_avaliam_falhas_com_envelope_invalido (test_experimento.Contratos.test_tempos_avaliam_falhas_com_envelope_invalido) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK

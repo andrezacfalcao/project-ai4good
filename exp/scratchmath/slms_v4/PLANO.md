@@ -33,3 +33,12 @@ denominador; filtro de pistas apresentado como qualidade pedagógica comprovada.
 - Revisão de código anterior às inferências: três falhas de robustez reproduzidas
   e corrigidas (telemetria malformada, métricas com envelope inválido e preservação
   do formulário preenchido). Oito testes passaram após as correções.
+- Protocolo, entradas e executor congelados em `3c13e2e`; SHA do manifesto
+  `4ccf178027570307dba4b52a26e9ae194b358a8e051ef9dfe1836c7979ab4ccd`.
+- Execução concluída: 342 chamadas válidas, sem falhas HTTP. Scripts de avaliação
+  e de reconstrução dos hashes concluídos; oito testes passaram na verificação
+  final. Saídas brutas, métricas e registros de ambiente preservados.
+- Sem alteração de parâmetros, prompts ou rótulos após observar resultados.
+  Os achados sobre escopo e tradução foram documentados, sem remover casos.
+- Classificação: Phi não superou Qwen; Gemma ficou abaixo. Aplicativo preservado.
+  Pistas: critérios técnicos medidos; revisão pedagógica ainda não realizada.

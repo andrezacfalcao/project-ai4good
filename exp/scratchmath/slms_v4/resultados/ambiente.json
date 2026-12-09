@@ -1,0 +1,14 @@
+{
+  "ollama": {
+    "version": "0.32.1"
+  },
+  "hardware": {
+    "platform": "Darwin",
+    "machine": "arm64",
+    "python": "3.14.6",
+    "httpx": "0.29.0",
+    "cpu": "Apple M3",
+    "ram_bytes": "17179869184"
+  },
+  "run_id": "4ccf178027570307dba4b52a26e9ae194b358a8e051ef9dfe1836c7979ab4ccd"
+}
